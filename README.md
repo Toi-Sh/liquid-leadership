@@ -40,7 +40,7 @@ To keep the top 2% of each performance rank instead of the default 5%:
 python focus_list.py --top-pct 0.02
 ```
 
-Monitor and Crowding are separate pages. Run them on their own:
+The daily GitHub run also refreshes Crowding from the CFTC report. A CFTC failure does not undo the equity scan. Monitor stays a separate page:
 
 ```bash
 python options_monitor.py

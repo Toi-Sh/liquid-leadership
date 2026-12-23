@@ -75,3 +75,15 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Update NEL scan for $(date -u +%F)"
           git push
+
+      - name: Refresh the weekly COT page
+        if: steps.scan.outputs.ran == 'true'
+        run: |
+          set -euo pipefail
+          python crowding.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add crowding.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Update COT crowding for $(date -u +%F)"
+          git push
