@@ -1,3 +1,4 @@
-tradingview-screener>=3.0
+# PyPI removed tradingview-screener. This is the 3.2.2 copy the scan already used.
+./vendor/tradingview-screener
 pandas>=2.0
 yfinance>=0.2.40

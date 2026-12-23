@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tradingview-screener"
+version = "3.2.2"
+description = "Vendored copy of tradingview-screener 3.2.2. PyPI and the upstream repo are gone."
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+dependencies = ["pandas>=2,<4", "requests>=2,<3"]
+
+[tool.setuptools.packages.find]
+include = ["tradingview_screener*"]
