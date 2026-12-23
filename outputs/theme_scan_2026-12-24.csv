@@ -1,0 +1,5 @@
+name,description,exchange,industry,close,change,volume,earn_yoy,sales_yoy,Perf.1M,sma10_rising,sma20_rising,tradingview_url
+QNT,Quantinuum Inc.,NASDAQ,Computer Processing Hardware,61.87,-1.731257941550196,1354013,75.15236160487558,329.3168880455408,98.36486053222185,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:QNT&interval=D
+LSCC,Lattice Semiconductor Corporation,NASDAQ,Semiconductors,182.42,-2.6470274308891066,2094922,285.64356435643566,118.25060555384744,61.48364537688663,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:LSCC&interval=D
+PLTR,Palantir Technologies Inc.,NASDAQ,Packaged Software,207.44,0.8213851761846891,8391475,136.86486486486487,95.87051643733088,31.862822998442617,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:PLTR&interval=D
+ANET,"Arista Networks, Inc.",NYSE,Computer Peripherals,230.2,1.7233760494918149,2791857,82.69979048189167,58.454273707923576,23.61390790710162,True,True,https://www.tradingview.com/chart/?symbol=NYSE:ANET&interval=D

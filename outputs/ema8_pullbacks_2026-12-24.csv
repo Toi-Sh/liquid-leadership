@@ -1,0 +1,7 @@
+name,close,ema8w,dist_to_ema8w_pct,ema8w_slope_pct,off_8w_high_pct,tagged_ema8w,ema8w_rising,signal,tradingview_url,description,exchange,industry,Perf.1M,Perf.3M,Perf.6M
+BNAI,10.36,10.3282,0.31,0.088,45.47,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:BNAI&interval=D,Brand Engagement Network Inc.,NASDAQ,Packaged Software,196.5616045845272,61.02484472049687,-41.755768148565
+VIA,41.5,41.2995,0.49,0.139,14.2,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:VIA&interval=D,"Via Transportation, Inc.",NYSE,Packaged Software,-9.010989010989013,40.434192672998634,169.88265971316818
+ATRC,60.325,59.7257,1.0,0.288,10.27,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:ATRC&interval=D,"AtriCure, Inc.",NASDAQ,Medical Specialties,7.57333333333333,1.5009223545195305,113.81625441696112
+GCT,67.28,65.6142,2.54,0.731,8.22,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:GCT&interval=D,GigaCloud Technology Inc,NASDAQ,Wholesale Distributors,9.085760517799368,30.852096273291927,113.54133671206843
+SG,12.45,12.1188,2.73,0.787,14.08,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:SG&interval=D,"Sweetgreen, Inc.",NYSE,Restaurants,-1.2282091917591076,61.88311688311688,41.00678733031674
+CDNA,81.71,79.4687,2.82,0.812,12.63,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:CDNA&interval=D,"CareDx, Inc.",NASDAQ,Medical Specialties,9.833088725817213,48.860553445469364,195.58312387791742

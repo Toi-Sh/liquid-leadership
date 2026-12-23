@@ -1,0 +1,4 @@
+name,close,SMA5,SMA10,SMA20,SMA30,sma5_gt_sma10,sma20_gt_sma30,sma20_30_gap_pct,cross_days_ago,signal,tradingview_url,description,exchange,industry,Perf.1M,Perf.3M,Perf.6M
+ZETA,36.805,37.285,35.6345,35.1038,34.8772,True,True,0.65,1,20x30_1D,https://www.tradingview.com/chart/?symbol=NYSE:ZETA&interval=D,Zeta Global Holdings Corp.,NYSE,Packaged Software,14.689353730877297,24.12162162162162,105.91367713004485
+UTI,26.13,25.706,24.171,21.9715,21.756,True,True,0.991,1,20x30_1D,https://www.tradingview.com/chart/?symbol=NYSE:UTI&interval=D,Universal Technical Institute Inc,NYSE,Miscellaneous Commercial Services,44.01098901098902,28.365149290259435,-34.81720964934096
+AVAV,138.29,135.254,134.973,117.5065,114.1597,True,True,2.932,1,20x30_1D,https://www.tradingview.com/chart/?symbol=NASDAQ:AVAV&interval=D,"AeroVironment, Inc.",NASDAQ,Aerospace & Defense,45.19748786151574,-9.926158269620334,1.3558060713233178

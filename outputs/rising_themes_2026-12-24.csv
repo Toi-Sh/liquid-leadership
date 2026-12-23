@@ -1,0 +1,11 @@
+date,frame,kind,industry,signal,prior_count,current_count,delta,members
+2026-12-24,1m,cluster,Semis complex,KICKOFF,0,3,3,Computer Peripherals|Computer Processing Hardware|Electronic Equipment/Instruments|Electronic Production Equipment|Electronics/Appliances|Semiconductors
+2026-12-24,1m,industry,Aerospace & Defense,KICKOFF,0,2,2,
+2026-12-24,1m,industry,Semiconductors,KICKOFF,0,2,2,
+2026-12-24,1m,industry,Packaged Software,RISING,5,9,4,
+2026-12-24,1m,industry,Information Technology Services,RISING,1,2,1,
+2026-12-24,6m,industry,Information Technology Services,KICKOFF,0,2,2,
+2026-12-24,6m,industry,Packaged Software,RISING,12,15,3,
+2026-12-24,3m,industry,Packaged Software,RISING,8,9,1,
+2026-12-24,3m,industry,Information Technology Services,RISING,1,2,1,
+2026-12-24,3m,cluster,Semis complex,RISING,1,2,1,Computer Peripherals|Computer Processing Hardware|Electronic Equipment/Instruments|Electronic Production Equipment|Electronics/Appliances|Semiconductors
