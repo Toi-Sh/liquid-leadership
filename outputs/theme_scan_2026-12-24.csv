@@ -1,5 +1,7 @@
 name,description,exchange,industry,close,change,volume,earn_yoy,sales_yoy,Perf.1M,sma10_rising,sma20_rising,tradingview_url
-QNT,Quantinuum Inc.,NASDAQ,Computer Processing Hardware,61.87,-1.731257941550196,1354013,75.15236160487558,329.3168880455408,98.36486053222185,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:QNT&interval=D
-LSCC,Lattice Semiconductor Corporation,NASDAQ,Semiconductors,182.42,-2.6470274308891066,2094922,285.64356435643566,118.25060555384744,61.48364537688663,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:LSCC&interval=D
-PLTR,Palantir Technologies Inc.,NASDAQ,Packaged Software,207.44,0.8213851761846891,8391475,136.86486486486487,95.87051643733088,31.862822998442617,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:PLTR&interval=D
-ANET,"Arista Networks, Inc.",NYSE,Computer Peripherals,230.2,1.7233760494918149,2791857,82.69979048189167,58.454273707923576,23.61390790710162,True,True,https://www.tradingview.com/chart/?symbol=NYSE:ANET&interval=D
+QNT,Quantinuum Inc.,NASDAQ,Computer Processing Hardware,62.59,-0.587674714104189,1872395,75.15236160487558,329.3168880455408,100.67329272202629,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:QNT&interval=D
+LSCC,Lattice Semiconductor Corporation,NASDAQ,Semiconductors,183.9,-1.8571886007044454,5335449,285.64356435643566,118.25060555384744,62.79378568583189,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:LSCC&interval=D
+QMCO,Quantum Corporation,NASDAQ,Computer Peripherals,19.57,3.5449735449735544,1117572,67.38930947465015,42.908395120784505,47.698113207547166,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:QMCO&interval=D
+PLTR,Palantir Technologies Inc.,NASDAQ,Packaged Software,207.83,1.0109356014580861,18190496,136.86486486486487,95.87051643733088,32.11073324222103,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:PLTR&interval=D
+KRMN,Karman Holdings Inc.,NYSE,Aerospace & Defense,38.33,-0.6222452683432771,1017513,173.01038062283737,65.55379473999689,21.182421751501735,True,True,https://www.tradingview.com/chart/?symbol=NYSE:KRMN&interval=D
+VIAV,Viavi Solutions Inc.,NASDAQ,Information Technology Services,34.13,0.07330303474565515,3072967,237.29071537290713,56.904045469742556,11.901639344262303,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:VIAV&interval=D
