@@ -600,6 +600,8 @@ def write_dashboard(output_dir: Path) -> Path:
         separators=(",", ":"),
     )
     tape_payload = json.dumps(tape_brief(output_dir), separators=(",", ":"))
+    from research import load_research
+    research_payload = json.dumps(load_research(output_dir), separators=(",", ":"))
     template = r'''<!doctype html>
 <html lang="en">
 <head>
@@ -621,8 +623,8 @@ def write_dashboard(output_dir: Path) -> Path:
   <meta name="twitter:title" content="State of the Markets">
   <meta name="twitter:description" content="Find non-extended leaders from the market’s most liquid momentum stocks.">
   <meta name="twitter:image" content="https://toi-sh.github.io/liquid-leadership/assets/nel-social-preview.png">
-  <link rel="icon" type="image/png" href="assets/nel-favicon.png">
-  <link rel="apple-touch-icon" href="assets/nel-favicon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/newsreader-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-sans-3-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="tokens.css?v=20261015j">
@@ -1000,6 +1002,8 @@ main {
 .desk-view .desk-block { margin-top: var(--space-sm); }
 .desk-block[hidden] { display: none; }
 .theme-scan { margin-top: var(--space-sm); }
+#theme-scan table.sheet { min-width: 52rem; }
+#theme-scan table.sheet col.c-industry { width: 14rem; }
 .theme-scan[hidden] { display: none; }
 .theme-scan__count {
   font-family: var(--font-mono);
@@ -1427,6 +1431,8 @@ tbody tr:nth-child(even) { background: color-mix(in oklch, var(--color-paper-2) 
   .col-rs-d,
   .col-rs-w,
   .col-below { display: none; }
+  #theme-scan .col-industry,
+  #theme-scan .col-vol { display: table-cell; }
   .bar-row {
     grid-template-columns: minmax(0, 1fr) 2rem;
     gap: var(--space-4) var(--space-8);
@@ -1474,15 +1480,22 @@ tbody tr:nth-child(even) { background: color-mix(in oklch, var(--color-paper-2) 
   }
   .panel h2, .nel-window h3, th, .scrollable-table th { background: var(--color-paper-3); }
 }
-  </style>
-  <link rel="stylesheet" href="nav.css?v=20261015n">
+  
+.lookup { display: flex; flex-wrap: wrap; gap: var(--space-8); align-items: end; margin: var(--space-12) 0; }
+.lookup label { display: flex; flex-direction: column; gap: 4px; }
+.lookup input { min-width: 10rem; }
+#lookup-sheet { margin: 0 0 var(--space-12); }
+#lookup-sheet h2 { margin: 0 0 var(--space-8); }
+.industry-rank { color: var(--color-muted); font-weight: 400; }
+</style>
+  <link rel="stylesheet" href="nav.css?v=20261223a">
   <link rel="stylesheet" href="shadcn-chart.css?v=20261015g">
 </head>
 <body>
 <a class="skip-link" href="#desk">Skip to desk</a>
 <main>
   <header class="nav-edge topbar">
-    <a class="bbg-brand" href="themes.html">
+    <a class="bbg-brand" href="index.html">
       <span class="bbg-product">GB Market Terminal</span>
     </a>
     <nav class="bbg-keys" aria-label="Terminal panels">
@@ -1497,13 +1510,19 @@ tbody tr:nth-child(even) { background: color-mix(in oklch, var(--color-paper-2) 
     </nav>
   </header>
   <p class="lede"><span id="bbg-session">US equity session</span></p>
-  <p class="qotd-strip" id="qotd">
-    <span id="qotd-text" class="qotd-strip__text"></span>
-    <span id="qotd-meta" class="qotd-strip__meta">Jesse Livermore</span>
-    <button id="qotd-next" class="btn btn--ghost" type="button">Next</button>
-  </p>
+  <form id="lookup-form" class="lookup">
+    <label>Look up a symbol <input id="lookup-symbol" name="symbol" type="text" maxlength="12" autocomplete="off" spellcheck="false"></label>
+    <button class="btn btn--ghost" type="submit">Show</button>
+  </form>
+  <div id="lookup-sheet" class="desk-note" hidden></div>
   <div id="desk">
-  <div id="view-themes" class="desk-view" data-view="themes">
+  <div id="view-overview" class="desk-view" data-view="overview">
+  <section class="desk-block" aria-labelledby="overview-title">
+    <div class="section-heading"><h1 id="overview-title" class="dashboard-title">State of the Markets</h1></div>
+    <div id="overview-brief" class="overview-brief"><p class="desk-note">Loading the latest close…</p></div>
+  </section>
+  </div>
+  <div id="view-themes" class="desk-view" data-view="themes" hidden>
   <section class="desk-block" aria-labelledby="thematic-title">
     <div class="section-heading"><h1 id="thematic-title" class="dashboard-title">Thematic Leadership</h1></div>
     <div id="rising-theme-alert" class="rising-alert" hidden role="note"></div>
@@ -1514,8 +1533,13 @@ tbody tr:nth-child(even) { background: color-mix(in oklch, var(--color-paper-2) 
     <div id="overlap-list" class="desk-note" role="note" hidden></div>
     <div id="earnings-week" class="desk-note" role="note" hidden></div>
     <div id="basket-match" class="desk-note" role="note" hidden></div>
-    <div id="theme-scan" class="theme-scan" hidden></div>
     <div id="leadership-sections" class="window-sections"></div>
+  </section>
+  </div>
+  <div id="view-scanner" class="desk-view" data-view="scanner" hidden>
+  <section class="desk-block" aria-labelledby="theme-scan-title">
+    <div class="section-heading"><h1 id="theme-scan-title" class="dashboard-title">Scanner</h1></div>
+    <div id="theme-scan" class="theme-scan" hidden></div>
   </section>
   </div>
   <div id="view-leaders" class="desk-view" data-view="leaders" hidden>
@@ -1523,6 +1547,14 @@ tbody tr:nth-child(even) { background: color-mix(in oklch, var(--color-paper-2) 
       <button class="subnav__tab" type="button" role="tab" data-hash="#liquid-title" aria-selected="true">Liquid Leaders</button>
       <button class="subnav__tab" type="button" role="tab" data-hash="#focus-title" aria-selected="false">Focus</button>
       <button class="subnav__tab" type="button" role="tab" data-hash="#nel-title" aria-selected="false">Non-extended</button>
+      <button class="subnav__tab" type="button" role="tab" data-hash="#swing-title" aria-selected="false">Swing</button>
+      <button class="subnav__tab" type="button" role="tab" data-hash="#position-title" aria-selected="false">Position</button>
+      <a class="subnav__tab" href="super-liquid.html">Super liquid</a>
+      <a class="subnav__tab" href="tight.html">Tight</a>
+      <a class="subnav__tab" href="liquid-strength.html">Liquid strength</a>
+      <a class="subnav__tab" href="screener.html">Screener</a>
+      <a class="subnav__tab" href="watchlist.html">Watchlist</a>
+      <a class="subnav__tab" href="archive.html">Archive</a>
     </div>
   <section class="desk-block" data-sub="liquid" aria-labelledby="liquid-title">
     <div class="section-heading">
@@ -1544,6 +1576,16 @@ tbody tr:nth-child(even) { background: color-mix(in oklch, var(--color-paper-2) 
       <button id="download-nel" class="btn btn--ghost" type="button">Export</button>
     </div>
     <div id="nel-sections" class="window-sections"></div>
+  </section>
+  <section class="desk-block" data-sub="swing" aria-labelledby="swing-title" hidden>
+    <div class="section-heading"><h2 id="swing-title">Swing</h2></div>
+    <p class="desk-note">Focus names with earnings not soon, the low of the day still inside the rule, and price not more than 5% past the 20-session pivot.</p>
+    <div class="table-wrap scrollable-table"><table class="sheet"><thead><tr><th>Symbol</th><th>Industry</th><th>1 month</th><th>Buy point</th><th>Stop</th><th>Days</th></tr></thead><tbody id="swing-table"></tbody></table></div>
+  </section>
+  <section class="desk-block desk-block--graphite" data-sub="position" aria-labelledby="position-title" hidden>
+    <div class="section-heading"><h2 id="position-title">Position</h2></div>
+    <p class="desk-note">Non-extended leaders on the list for at least 5 sessions, with earnings more than 15 days away, and either an 8-week pullback or 10 sessions on the list.</p>
+    <div class="table-wrap scrollable-table"><table class="sheet"><thead><tr><th>Symbol</th><th>Industry</th><th>1 month</th><th>Buy point</th><th>Stop</th><th>Days</th></tr></thead><tbody id="position-table"></tbody></table></div>
   </section>
   </div>
   <div id="view-setups" class="desk-view" data-view="setups" hidden>
@@ -1583,6 +1625,11 @@ tbody tr:nth-child(even) { background: color-mix(in oklch, var(--color-paper-2) 
   </section>
   </div>
   </div>
+  <p class="qotd-strip" id="qotd">
+    <span id="qotd-text" class="qotd-strip__text"></span>
+    <span id="qotd-meta" class="qotd-strip__meta">Jesse Livermore</span>
+    <button id="qotd-next" class="btn btn--ghost" type="button">Next</button>
+  </p>
 </main>
 <footer class="foot-line">
   <p>GB Market Terminal · not financial advice</p>
@@ -1594,6 +1641,7 @@ const history = __DATA__;
 const QUOTES = __QUOTES__;
 const BASKETS = __BASKETS__;
 const TAPE = __TAPE__;
+const RESEARCH = __RESEARCH__;
 (function initQuoteOfDay() {
   const text = document.getElementById('qotd-text');
   const meta = document.getElementById('qotd-meta');
@@ -2045,7 +2093,7 @@ function renderThemeScan(snapshot) {
     return `<tr>${tickerMarkup(row)}<td class="col-industry">${industryLink(row.industry)}</td><td>${formatNumber(row.close)}</td><td class="col-perf${dayClass}">${formatPct(row.change)}</td><td class="col-vol">${formatShares(row.volume)}</td><td class="col-perf">${formatPct(row.earn_yoy)}</td><td class="col-perf">${formatPct(row.sales_yoy)}</td>${noteMarkup(row)}</tr>`;
   }).join('') : '<tr><td class="empty" colspan="8">No stock in these themes passed every check.</td></tr>';
   const countLabel = rows.length ? stockCount(rows.length) : 'No stocks';
-  host.innerHTML = `<div class="section-heading"><h2>Theme scan</h2><span class="theme-scan__count">${countLabel}</span></div><p class="rs-lede">${themeLine}</p><div class="table-wrap scrollable-table"><table class="sheet"><colgroup><col class="c-symbol"><col class="c-industry"><col class="c-flag"><col class="c-flag"><col class="c-vol"><col class="c-perf"><col class="c-perf"><col class="c-note"></colgroup><thead><tr><th>Symbol</th><th>Theme</th><th>Price</th><th>Day</th><th>Volume</th><th>Earnings</th><th>Sales</th><th>Notes</th></tr></thead><tbody>${body}</tbody></table></div>`;
+  host.innerHTML = `<div class="section-heading"><span class="theme-scan__count">${countLabel}</span></div><p class="rs-lede">${themeLine}</p><div class="table-wrap scrollable-table"><table class="sheet"><colgroup><col class="c-symbol"><col class="c-industry"><col class="c-flag"><col class="c-flag"><col class="c-vol"><col class="c-perf"><col class="c-perf"><col class="c-note"></colgroup><thead><tr><th>Symbol</th><th class="col-industry">Theme</th><th>Price</th><th>Day</th><th class="col-vol">Volume</th><th>Earnings</th><th>Sales</th><th>Notes</th></tr></thead><tbody>${body}</tbody></table></div>`;
 }
 function nameSet(rows) {
   const names = new Set();
@@ -2400,10 +2448,14 @@ function downloadSymbols(key, filePrefix) {
   const link = document.createElement('a'); link.download = `${filePrefix}_symbols_${snapshot.date}.csv`; link.href = URL.createObjectURL(blob); link.click(); URL.revokeObjectURL(link.href);
 }
 const panelViews = {
+  '#overview-title': { view: 'overview', sub: '' },
   '#thematic-title': { view: 'themes', sub: '' },
+  '#theme-scan': { view: 'scanner', sub: '' },
   '#liquid-title': { view: 'leaders', sub: 'liquid' },
   '#focus-title': { view: 'leaders', sub: 'focus' },
   '#nel-title': { view: 'leaders', sub: 'nel' },
+  '#swing-title': { view: 'leaders', sub: 'swing' },
+  '#position-title': { view: 'leaders', sub: 'position' },
   '#rs-title': { view: 'setups', sub: 'rs' },
   '#ema8-title': { view: 'setups', sub: 'ema8' },
   '#ma-stack-title': { view: 'setups', sub: 'ma' },
@@ -2412,6 +2464,7 @@ const panelViews = {
 const panelGroups = Object.fromEntries(Object.entries(panelViews).map(([hash, spec]) => [hash, spec.view]));
 const deskPages = {
   'themes.html': '#thematic-title',
+  'scanner.html': '#theme-scan',
   'liquid.html': '#liquid-title',
   'focus.html': '#focus-title',
   'nel.html': '#nel-title',
@@ -2427,7 +2480,7 @@ function deskFile() {
 }
 function hashForLocation() {
   if (panelViews[location.hash]) return location.hash;
-  return deskPages[deskFile()] || '#thematic-title';
+  return deskPages[deskFile()] || '#overview-title';
 }
 function deskUrl(file) {
   const path = location.pathname;
@@ -2441,7 +2494,7 @@ function closeDeskMenus() {
   });
 }
 function setCurrentPanel(hash) {
-  const group = panelGroups[hash] || 'themes';
+  const group = panelGroups[hash] || 'overview';
   document.querySelectorAll('.desk-tab[data-panel]').forEach(tab => {
     if (tab.dataset.panel === 'tape') return;
     if (tab.dataset.panel === group) tab.setAttribute('aria-current', 'true');
@@ -2466,8 +2519,8 @@ function syncAddress(hash, mode) {
   else history.replaceState({panel: hash}, '', target);
 }
 function showPanel(hash, mode) {
-  const spec = panelViews[hash] || panelViews['#thematic-title'];
-  const resolved = panelViews[hash] ? hash : '#thematic-title';
+  const spec = panelViews[hash] || panelViews['#overview-title'];
+  const resolved = panelViews[hash] ? hash : '#overview-title';
   document.querySelectorAll('.desk-view').forEach(view => {
     view.hidden = view.dataset.view !== spec.view;
   });
@@ -2559,6 +2612,9 @@ function onViewportChange() {
 }
 if (!history.length) { document.querySelector('main').innerHTML = '<p class="empty">Run the scanner once to create a momentum-leader snapshot.</p>'; } else { downloadLiquidButton.addEventListener('click', () => downloadSymbols('liquid', 'liquid_leaders')); downloadNelButton.addEventListener('click', () => downloadSymbols('nel', 'nel')); if (downloadFocusButton) downloadFocusButton.addEventListener('click', () => downloadSymbols('focus', 'focus')); if (downloadRsButton) downloadRsButton.addEventListener('click', () => downloadSymbols('rs_leads', 'rs_leads')); if (downloadEma8Button) downloadEma8Button.addEventListener('click', () => downloadSymbols('ema8_pullbacks', 'ema8_pullbacks')); if (downloadMaStackButton) downloadMaStackButton.addEventListener('click', () => downloadSymbols('ma_stack', 'ma_stack')); if (downloadAplusButton) downloadAplusButton.addEventListener('click', () => downloadSymbols('a_plus_flags', 'a_plus_flags')); window.addEventListener('resize', onViewportChange, { passive: true }); render(); showPanel(hashForLocation(), 'replace'); window.addEventListener('popstate', () => showPanel(hashForLocation(), 'stay')); }
 </script>
+<script src="research.js"></script>
+<script src="overview.js"></script>
+<script src="platform.js?v=scan2" defer></script>
 </body>
 </html>'''
     rendered = (
@@ -2566,6 +2622,7 @@ if (!history.length) { document.querySelector('main').innerHTML = '<p class="emp
         .replace("__QUOTES__", quotes_payload)
         .replace("__BASKETS__", baskets_payload)
         .replace("__TAPE__", tape_payload)
+        .replace("__RESEARCH__", research_payload)
     )
     dashboard.write_text(rendered, encoding="utf-8")
     pages_entrypoint.write_text(rendered, encoding="utf-8")

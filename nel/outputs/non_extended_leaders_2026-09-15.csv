@@ -1,0 +1,43 @@
+name,description,exchange,industry,close,SMA50,ADRP,ATRP,average_volume_10d_calc,average_volume_30d_calc,dollar_volume_30d,Perf.1M,perf_1m_rank,Perf.3M,perf_3m_rank,Perf.6M,perf_6m_rank,Perf.Y,perf_1y_rank,momentum_score,atr_extension_from_50d,is_top_1m,is_top_3m,is_top_6m,is_top_1y
+SNDK,Sandisk Corporation,NASDAQ,Computer Peripherals,1551.99,1514.01,5.8,7.71,11776328.2,13105323.6,20339331174.0,-5.76,178,-27.28,317,112.6,36,1701.92,1,445.37,0.33,False,False,False,True
+AXTI,AXT Inc,NASDAQ,Electronic Production Equipment,57.06,62.7,9.03,13.07,8477925.8,10778813.533333331,615039100.0,-27.3,393,-47.46,407,21.4,170,1459.02,2,351.41,-0.69,False,False,False,True
+NUAI,"New Era Energy & Digital, Inc.",NASDAQ,Engineering & Construction,5.6,5.04,7.91,9.37,6144717.1,5784546.733333333,32393462.0,10.67,58,1.27,176,0.9,247,1303.51,3,329.09,1.18,False,False,False,True
+ERAS,"Erasca, Inc.",NASDAQ,Pharmaceuticals: Major,16.16,18.12,7.05,6.81,4421899.1,3585975.3666666667,57949362.0,-7.66,206,11.99,136,20.96,173,935.9,4,240.3,-1.59,False,False,False,True
+SLS,"SELLAS Life Sciences Group, Inc.",NASDAQ,Pharmaceuticals: Major,11.72,12.67,9.46,10.21,7154423.2,7075416.0,82959253.0,-5.44,172,54.28,29,134.03,22,534.05,5,179.23,-0.73,False,False,True,True
+ORKA,"Oruka Therapeutics, Inc.",NASDAQ,Pharmaceuticals: Major,95.93,95.52,5.17,5.43,720149.9,761069.5,73009397.0,-9.52,235,38.93,48,132.39,24,522.92,6,171.18,0.08,False,False,False,True
+DELL,Dell Technologies Inc.,NYSE,Computer Processing Hardware,534.28,451.7,5.65,6.35,13531004.4,8020894.2,4285403353.0,7.72,72,29.32,73,249.87,4,332.73,13,154.91,2.88,False,False,True,True
+SYRE,"Spyre Therapeutics, Inc.",NASDAQ,Pharmaceuticals: Major,90.8,98.19,4.53,5.4,1170715.9,1034649.9,93946211.0,-10.29,246,8.69,147,105.06,41,480.19,8,145.91,-1.39,False,False,False,True
+MU,"Micron Technology, Inc.",NASDAQ,Semiconductors,924.03,927.58,4.04,5.77,25672256.9,28827629.5,26637594487.0,-5.65,173,-15.97,250,98.82,46,488.64,7,141.46,-0.07,False,False,False,True
+MXL,"MaxLinear, Inc",NASDAQ,Semiconductors,64.79,72.85,6.22,9.38,2488326.0,2307408.433333333,149496992.0,-15.47,298,-26.37,308,284.51,3,311.37,17,138.51,-1.18,False,False,True,True
+ETON,"Eton Pharmaceuticals, Inc.",NASDAQ,Pharmaceuticals: Major,57.62,49.9,4.62,5.3,465708.5,597063.0333333333,34402772.0,4.9,88,78.5,13,206.16,10,226.46,26,129.0,2.92,False,True,True,False
+DFTX,"Definium Therapeutics, Inc.",NASDAQ,Pharmaceuticals: Major,40.25,43.05,4.64,5.73,2157917.4999999986,2192986.166666665,88267693.0,-6.4,184,70.19,19,123.12,27,326.38,14,128.32,-1.14,False,True,False,True
+RVMD,"Revolution Medicines, Inc.",NASDAQ,Pharmaceuticals: Other,205.11,198.56,4.02,3.72,1452330.1,1700554.7666666666,348800788.0,1.79,108,29.59,72,106.91,39,340.62,11,119.73,0.89,False,False,False,True
+BFLY,"Butterfly Network, Inc.",NYSE,Medical Specialties,7.41,7.99,6.6,7.22,4096133.3,5192863.366666666,38479118.0,-14.34,285,31.15,69,76.01,68,371.97,10,116.2,-1.01,False,False,False,True
+LITE,Lumentum Holdings Inc.,NASDAQ,Electrical Products,835.03,828.58,6.62,8.33,4092717.8,4698283.933333334,3923208033.0,-6.46,186,-12.88,233,17.75,182,412.23,9,102.66,0.09,False,False,False,True
+BAND,Bandwidth Inc.,NASDAQ,Packaged Software,48.97,54.73,8.59,9.34,1034105.6,860585.6666666666,42142880.0,-8.83,225,-6.9,206,227.12,9,198.42,38,102.45,-1.13,False,False,True,False
+APPS,"Digital Turbine, Inc.",NASDAQ,Packaged Software,11.72,10.63,5.61,6.8,2700044.3,3756155.5,44040923.0,-7.46,200,19.28,105,240.84,6,153.9,52,101.64,1.52,False,False,True,False
+INTC,Intel Corporation,NASDAQ,Semiconductors,97.19,97.89,4.02,5.8,89577251.8,97876872.8,9512653267.0,-6.98,193,-22.31,284,119.89,31,303.61,18,98.55,-0.12,False,False,False,True
+STX,Seagate Technology Holdings PLC,NASDAQ,Computer Peripherals,805.55,847.92,5.13,6.77,3402132.7,3952119.7,3183630024.0,-14.42,286,-22.84,288,92.01,52,314.41,16,92.29,-0.74,False,False,False,True
+NEO,"NeoGenomics, Inc.",NASDAQ,Medical/Nursing Services,18.41,15.93,4.72,4.47,1431281.3,1721601.933333333,31694692.0,12.39,46,78.91,12,125.61,26,131.28,66,87.05,3.49,False,True,False,False
+BE,Bloom Energy Corporation,NYSE,Electronic Production Equipment,257.05,225.43,5.73,7.65,14181417.5,13235490.433333334,3402182816.0,10.01,60,-6.22,205,59.23,83,282.17,20,86.3,1.83,False,False,False,True
+MRVL,"Marvell Technology, Inc.",NASDAQ,Semiconductors,218.82,216.32,4.96,7.04,19821513.1,23158031.366666667,5067440424.0,-1.16,130,-26.85,314,140.99,17,225.59,27,84.64,0.16,False,False,True,False
+CORT,Corcept Therapeutics Incorporated,NASDAQ,Pharmaceuticals: Major,111.8,106.64,4.36,4.31,873948.3,878164.7666666667,98178821.0,1.08,111,34.41,59,238.69,7,53.42,136,81.9,1.12,False,False,True,False
+DK,"Delek US Holdings, Inc.",NYSE,Oil Refining/Marketing,74.47,65.82,5.49,5.6,2209818.1,1740016.9,129579059.0,8.84,68,69.25,20,71.95,75,172.89,46,80.73,2.35,False,True,False,False
+WDC,Western Digital Corporation,NASDAQ,Computer Peripherals,426.94,492.58,5.37,7.37,5413100.7,7022548.833333328,2998206999.0,-15.21,292,-37.83,368,37.92,125,337.99,12,80.72,-1.81,False,False,False,True
+BLZE,"Backblaze, Inc.",NASDAQ,Computer Peripherals,12.84,15.34,5.87,8.26,1658458.2,3102779.966666667,39839695.0,-35.86,413,56.59,26,249.86,5,35.87,161,76.62,-1.97,False,False,True,False
+PBF,PBF Energy Inc.,NYSE,Oil Refining/Marketing,70.4,66.87,5.73,6.02,3415084.2,3029106.1666666665,213249074.0,-5.16,166,80.56,9,53.04,97,163.14,49,72.9,0.88,False,True,False,False
+HPE,Hewlett Packard Enterprise Company,NYSE,Computer Processing Hardware,55.41,51.39,5.71,6.77,36059023.8,22233535.933333352,1231960226.0,-8.38,218,12.77,132,155.23,16,128.73,67,72.09,1.16,False,False,True,False
+OSCR,"Oscar Health, Inc.",NYSE,Managed Health Care,33.81,30.65,5.12,5.28,4805191.1,5552982.733333333,187746346.0,9.95,61,15.83,117,155.36,15,74.91,104,64.01,1.96,False,False,True,False
+BB,BlackBerry Limited,NYSE,Packaged Software,7.75,8.79,4.09,5.0,8691533.7,9442157.466666674,73176720.0,-14.27,283,-15.21,243,134.14,21,98.72,86,50.84,-2.37,False,False,True,False
+VICR,Vicor Corporation,NASDAQ,Electronic Components,184.73,217.05,5.97,8.39,650520.3,738047.5666666667,136339527.0,-18.26,323,-43.2,391,-6.46,279,263.86,21,48.98,-1.78,False,False,False,True
+PENG,"Penguin Solutions, Inc.",NASDAQ,Semiconductors,46.59,57.14,5.3,7.86,1396931.7,1511754.9666666666,70432664.0,-23.42,368,-26.97,315,166.53,13,78.92,97,48.76,-2.35,False,False,True,False
+AAOI,"Applied Optoelectronics, Inc.",NASDAQ,Semiconductors,95.76,114.23,5.94,10.75,6363511.6,10560667.733333332,1011289542.0,-26.56,388,-50.69,412,0.44,250,253.75,22,44.23,-1.5,False,False,False,True
+NTSK,"Netskope, Inc.",NASDAQ,Packaged Software,17.0,13.82,6.42,6.38,7428130.2,5293509.366666666,89989659.0,5.0,87,92.96,6,82.8,61,-24.41,311,39.09,3.61,False,True,False,False
+APPN,Appian Corporation,NASDAQ,Packaged Software,38.31,32.02,5.46,5.66,1031179.7,925141.4666666668,35442170.0,2.74,101,64.63,22,52.14,100,24.46,183,35.99,3.47,False,True,False,False
+NAVN,"Navan, Inc.",NASDAQ,Packaged Software,21.37,26.92,6.4,7.63,5316992.3,3190580.7666666666,68182711.0,-28.58,401,7.71,151,137.44,20,6.85,232,30.86,-2.7,False,False,True,False
+PAY,"Paymentus Holdings, Inc.",NYSE,Miscellaneous Commercial Services,37.08,35.08,4.14,4.66,1007169.2,1215625.1333333333,45075380.0,-12.07,263,71.83,17,48.98,106,13.19,212,30.48,1.23,False,True,False,False
+SG,"Sweetgreen, Inc.",NYSE,Restaurants,7.25,6.64,5.32,6.09,5051738.1,6021666.633333334,43657083.0,20.83,22,-17.61,261,31.34,145,-14.61,283,4.99,1.52,True,False,False,False
+MARA,"MARA Holdings, Inc.",NASDAQ,Data Processing Services,11.5,11.25,6.94,7.86,41953547.1,46375917.53333333,533323052.0,27.64,19,-20.96,276,27.21,157,-29.49,326,1.1,0.28,True,False,False,False
+BTDR,Bitdeer Technologies Group,NASDAQ,Data Processing Services,11.66,11.17,6.69,8.45,10061577.5,14098312.133333333,164386319.0,31.9,15,-35.9,358,29.56,151,-27.8,321,-0.56,0.52,True,False,False,False
+COIN,"Coinbase Global, Inc.",NASDAQ,Investment Banks/Brokers,191.45,165.57,5.14,5.77,8427696.8,9147376.6,1751265250.0,26.44,21,13.08,128,-7.41,280,-40.73,354,-2.16,2.71,True,False,False,False
+RBLX,Roblox Corporation,NYSE,Packaged Software,51.29,44.54,4.13,4.66,10729728.6,12429133.566666666,637490261.0,33.26,13,11.74,137,-10.57,298,-61.53,407,-6.77,3.25,True,False,False,False

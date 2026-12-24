@@ -321,7 +321,8 @@ def render(markets: list[dict]) -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Crowding | GB Market Terminal</title>
   <meta name="robots" content="index, follow">
-  <link rel="icon" type="image/png" href="assets/nel-favicon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/newsreader-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-sans-3-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="tokens.css?v=20261015j">
@@ -454,13 +455,13 @@ def render(markets: list[dict]) -> str:
       }}
     }}
   </style>
-  <link rel="stylesheet" href="nav.css?v=20261015n">
+  <link rel="stylesheet" href="nav.css?v=20261223a">
   <link rel="stylesheet" href="shadcn-chart.css?v=20261015g">
 </head>
 <body>
 <a class="skip-link" href="#crowding">Skip to crowding</a>
 <header class="nav-edge">
-  <div class="brand"><h1 class="product">GB Market Terminal</h1></div>
+  <a class="brand" href="index.html"><span class="product">GB Market Terminal</span></a>
   <nav class="bbg-keys" aria-label="Terminal panels">
     <a class="desk-tab" href="regime.html">Regime</a>
     <a class="desk-tab" href="monitor.html">Monitor</a>
@@ -488,6 +489,7 @@ def render(markets: list[dict]) -> str:
 </main>
 <p class="foot">Net is long contracts minus short contracts. Share is that net divided by open interest. The dashed line is zero. Range is the group’s place in its own last {reports} reports. Not an instruction to trade.</p>
 {script}
+<script src="platform.js" defer></script>
 </body>
 </html>
 """

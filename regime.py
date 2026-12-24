@@ -20,6 +20,8 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 
+from research import distribution_days, posture_line
+
 
 PROJECT_DIR = Path(__file__).resolve().parent
 HTML_PATH = PROJECT_DIR / "regime.html"
@@ -623,6 +625,23 @@ def download_indexes() -> tuple[pd.DataFrame, pd.DataFrame, pd.Series]:
     return closes, vix_range, intraday
 
 
+def index_distribution() -> dict[str, int]:
+    """Distribution-day counts for SPY and QQQ. A miss leaves the page without the count."""
+    try:
+        import yfinance as yf
+        raw = yf.download(["SPY", "QQQ"], period="3mo", auto_adjust=True, progress=False, threads=True, group_by="column")
+        close = _as_dates(_field(raw, "Close"))
+        volume = _as_dates(_field(raw, "Volume"))
+    except Exception as error:  # noqa: BLE001
+        print(f"Distribution days skipped ({error})", flush=True)
+        return {}
+    counts = {}
+    for symbol in ("SPY", "QQQ"):
+        if symbol in close.columns and symbol in volume.columns:
+            counts[symbol] = distribution_days(close[symbol], volume[symbol])
+    return counts
+
+
 def load_closes(universe: pd.DataFrame, refresh: bool) -> pd.DataFrame:
     names = universe["name"].tolist()
     nyse = set(universe.loc[universe["exchange"].str.upper() == "NYSE", "name"])
@@ -874,6 +893,19 @@ def _quote_card(name: str, price: float, change_pct: float | None, relation: str
     </article>"""
 
 
+def distribution_note(snapshot: dict) -> str:
+    counts = snapshot.get("distribution") or {}
+    if not counts:
+        return ""
+    bits = []
+    for symbol in ("SPY", "QQQ"):
+        if symbol in counts:
+            n = int(counts[symbol])
+            word = "day" if n == 1 else "days"
+            bits.append(f"{symbol} has {n} distribution {word} in 25 sessions")
+    return " " + ". ".join(bits) + "." if bits else ""
+
+
 def render_html(snapshot: dict, health_rows: list[dict]) -> str:
     stage = html.escape(str(snapshot["stage"]))
     arrow_class = "up" if snapshot["arrow"] == "up" else "down"
@@ -916,7 +948,7 @@ def render_html(snapshot: dict, health_rows: list[dict]) -> str:
     )
     body = f"""
 <header class="nav-edge">
-  <div class="brand"><h1 class="product">GB Market Terminal</h1></div>
+  <a class="brand" href="index.html"><span class="product">GB Market Terminal</span></a>
   <nav class="bbg-keys" aria-label="Terminal panels">
     <a class="desk-tab" href="regime.html" aria-current="page">Regime</a>
     <a class="desk-tab" href="monitor.html">Monitor</a>
@@ -936,6 +968,7 @@ def render_html(snapshot: dict, health_rows: list[dict]) -> str:
       <h2 id="stage-label" class="stage-name stage-{arrow_class}">{stage}</h2>
       <dl class="stage-meta"><div><dt>Since</dt><dd>{html.escape(snapshot["since"])}</dd></div><div><dt>{session_word}</dt><dd>{snapshot["sessions"]}</dd></div></dl>
       <p class="cycle-note cycle-note-{note_kind}" role="note"><span class="lede-mark" aria-hidden="true">{note_mark}</span><span class="visually-hidden">{note_word}. </span>{html.escape(snapshot["progress"])}</p>
+      <p class="cycle-note" role="note">{html.escape(posture_line(str(snapshot["stage"])))}{distribution_note(snapshot)}</p>
     </section>
     <section class="panel cycle" aria-labelledby="cycle-label">
       <h2 id="cycle-label" class="kicker">Stages</h2>
@@ -1190,6 +1223,7 @@ def write_regime(output_dir: Path, max_names: int = 1400, refresh: bool = False)
     )
     session_label = f"{last_session.day} {last_session.strftime('%b')}"
     rows = health_rows(index_closes, session_label)
+    snapshot["distribution"] = index_distribution()
     HTML_PATH.write_text(render_html(snapshot, rows), encoding="utf-8")
     paths = write_csvs(days, output_dir)
     paths.append(HTML_PATH)
@@ -1223,7 +1257,8 @@ HTML_PAGE = r"""<!doctype html>
   <title>Regime | GB Market Terminal</title>
   <meta name="description" content="Market regime, T2108, breadth, and the index tape.">
   <meta name="robots" content="index, follow">
-  <link rel="icon" type="image/png" href="assets/nel-favicon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/newsreader-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-sans-3-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="tokens.css?v=20261015j">
@@ -1571,13 +1606,14 @@ HTML_PAGE = r"""<!doctype html>
       .desk-tab, .skip-link { transition: none; }
     }
   </style>
-  <link rel="stylesheet" href="nav.css?v=20261015n">
+  <link rel="stylesheet" href="nav.css?v=20261223a">
   <link rel="stylesheet" href="charts.css?v=20261015d">
   <link rel="stylesheet" href="shadcn-chart.css?v=20261015g">
 </head>
 <body>
 <a class="skip-link" href="#regime">Skip to regime</a>
 __BODY__
+<script src="platform.js" defer></script>
 </body>
 </html>
 """

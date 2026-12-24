@@ -1,0 +1,55 @@
+name: NEL capture after-hours
+
+on:
+  schedule:
+    # The pair covers 8:30 PM New York across daylight-saving changes. Each
+    # run saves the latest completed session, so the non-matching run is a
+    # harmless retry.
+    - cron: "30 0,1 * * 2-6"
+    # Retry after the overnight session completes at 4 AM New York.
+    - cron: "30 9,10 * * 2-6"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: nel-repository-writes
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: nel
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dashboard dependencies
+        run: pip install -r requirements.txt
+      - name: Capture the completed extended-hours segment
+        run: |
+          NY_HOUR=$(TZ=America/New_York date +%H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$NY_HOUR" -ge 4 ] && [ "$NY_HOUR" -lt 8 ]; then
+            python scripts/capture_after_hours.py --overnight-only
+          else
+            python scripts/capture_after_hours.py
+          fi
+      - name: Regenerate ETF dashboards
+        run: python etf_dashboard.py
+      - name: Publish the captured session
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outputs/etf/extended_hours.json themes.html sectors.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "NEL capture after-hours for $(date -u +%F)"
+          git push
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

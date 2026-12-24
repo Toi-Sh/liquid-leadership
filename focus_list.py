@@ -543,6 +543,12 @@ def main() -> None:
         theme_scan_summary = f" | theme scan skipped ({error})"
     except Exception as error:  # noqa: BLE001 — the desk still publishes if the theme scan fails
         theme_scan_summary = f" | theme scan failed ({error})"
+    try:
+        from research import write_research
+
+        paths.append(write_research(args.output_dir))
+    except Exception as error:  # noqa: BLE001 — pivots are additive; a quote miss must not drop the desk
+        print(f"Research refresh failed ({error})", flush=True)
     paths.append(write_dashboard(args.output_dir))
     try:
         from theme_tracker import write_theme_tracker

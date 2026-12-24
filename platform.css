@@ -1,0 +1,53 @@
+.platform-bar {
+  box-sizing: border-box;
+  position: sticky;
+  top: 8px;
+  z-index: 300;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+  min-height: 3.5rem;
+  margin: 8px 24px 0;
+  padding: 0 16px;
+  background: color-mix(in oklch, var(--color-paper-3, #262626) 46%, transparent);
+  color: var(--color-ink, #f4f1ea);
+  border: 1px solid color-mix(in oklch, white 28%, transparent);
+  border-radius: 12px;
+  box-shadow: inset 0 1px 0 color-mix(in oklch, white 32%, transparent);
+  backdrop-filter: blur(14px) saturate(1.35);
+  font-family: var(--font-sans, "Source Sans 3", sans-serif);
+}
+.platform-brand {
+  display: flex;
+  align-items: center;
+  color: var(--color-accent, #e08a2c);
+  text-decoration: none;
+  font-family: var(--font-display, "Newsreader", serif);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.platform-bar nav {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  align-items: stretch;
+  gap: 0;
+  flex-wrap: wrap;
+}
+.platform-bar nav a {
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  color: var(--color-ink, #f4f1ea);
+  text-decoration: none;
+  font-size: 13px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+.platform-bar nav a[aria-current="page"] {
+  color: var(--color-accent, #e08a2c);
+  border-bottom-color: var(--color-accent, #e08a2c);
+}

@@ -385,7 +385,8 @@ HTML_TEMPLATE = r"""<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Monitor | GB Market Terminal</title>
   <meta name="description" content="Implied volatility, open interest, and gamma walls for SPY, QQQ, and IWM.">
-  <link rel="icon" type="image/png" href="assets/nel-favicon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/newsreader-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-sans-3-latin-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="tokens.css?v=20261015j">
@@ -563,14 +564,14 @@ HTML_TEMPLATE = r"""<!doctype html>
       }
     }
   </style>
-  <link rel="stylesheet" href="nav.css?v=20261015n">
+  <link rel="stylesheet" href="nav.css?v=20261223a">
   <link rel="stylesheet" href="charts.css?v=20261015d">
   <link rel="stylesheet" href="shadcn-chart.css?v=20261015g">
 </head>
 <body>
 <a class="skip-link" href="#monitor">Skip to monitor</a>
 <header class="nav-edge">
-  <a class="brand" href="themes.html">GB Market Terminal</a>
+  <a class="brand" href="index.html">GB Market Terminal</a>
   <nav class="bbg-keys" aria-label="Terminal panels">
     <a class="desk-tab" href="regime.html">Regime</a>
     <a class="desk-tab" href="monitor.html" aria-current="page">Monitor</a>
@@ -888,6 +889,7 @@ document.addEventListener("click", event => {
 });
 paint();
 </script>
+<script src="platform.js" defer></script>
 </body>
 </html>
 """

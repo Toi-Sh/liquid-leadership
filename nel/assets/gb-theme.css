@@ -1,0 +1,235 @@
+/* GB Market Terminal theme over the copied console. Loaded last.
+   shortcut: !important beats NEL's more specific hardcoded greens and reds; drop it if workspace.css is rewritten to tokens. */
+:root {
+  --bg: var(--color-paper);
+  --panel: var(--color-paper-2);
+  --panel-2: var(--color-paper-2);
+  --soft: var(--color-paper-3);
+  --line: var(--color-rule);
+  --text: var(--color-ink);
+  --muted: var(--color-muted);
+  --green: var(--color-up);
+  --red: var(--color-down);
+  --gold: var(--color-accent);
+  --orange: var(--color-accent);
+  --cyan: var(--color-series-3);
+  --blue: var(--color-up);
+  --violet: var(--color-series-5);
+  --pink: var(--color-down);
+  --purple: var(--color-series-5);
+  --up: var(--color-up);
+  --down: var(--color-down);
+  --previous: var(--color-prior);
+  --track: var(--color-paper-3);
+}
+
+body {
+  background: var(--color-paper) !important;
+  color: var(--color-ink) !important;
+  font-family: var(--font-sans) !important;
+}
+
+h1, h2, h3, .brand, .workspace-top h1, .command-hero h2, .page-lead h2, .breadth-command h2, .dashboard-title {
+  font-family: var(--font-display) !important;
+  font-weight: 400 !important;
+  letter-spacing: -0.02em;
+}
+
+.brand,
+.workspace-top .eyebrow,
+.rail nav a.active,
+.rail nav a.active i {
+  color: var(--color-accent) !important;
+}
+
+.rail {
+  background: color-mix(in oklch, var(--color-paper-3) 46%, transparent) !important;
+  border-bottom: 1px solid color-mix(in oklch, white 28%, transparent) !important;
+  backdrop-filter: blur(14px) saturate(1.35);
+}
+
+.card,
+.hero,
+.command-hero,
+.breadth-command,
+.panel,
+.nel-window,
+.bm-panel,
+.db-findings > a,
+.db-market,
+.db-position {
+  background: var(--color-paper-2) !important;
+  border-color: var(--color-rule) !important;
+  box-shadow: none;
+}
+
+.positive,
+.up,
+.tick-up,
+.debrief-dashboard .positive,
+.flow-console .positive,
+.market-flow .positive,
+.positioning-page .cot-position h4.positive,
+.positioning-page .cot-header-alerts .positive,
+.db-position.positive > strong,
+.db-session-heading i,
+.q-one,
+.flow-extension-side.above,
+.market-benchmark b,
+.market-comparison header small b,
+.bm-console .bm-stockbee-table td.sb-green,
+.bm-console .bm-stockbee-table td.sb-dark-green,
+.bm-console .bm-stockbee-table td[data-reading-key="sp"][style*="133,214,93"],
+.bm-console .bm-stockbee-table td[data-reading-key="sp"][style*="oklch(76%"] {
+  color: var(--color-up) !important;
+}
+
+.negative,
+.down,
+.tick-down,
+.debrief-dashboard .negative,
+.flow-console .negative,
+.market-flow .negative,
+.positioning-page .cot-position h4.negative,
+.positioning-page .cot-header-alerts .negative,
+.db-position.negative > strong,
+.q-four,
+.flow-extension-side.below,
+.bm-console .bm-stockbee-table td.sb-red,
+.bm-console .bm-stockbee-table td.sb-soft-red,
+.bm-console .bm-stockbee-table td[data-reading-key="sp"][style*="255,50,102"],
+.bm-console .bm-stockbee-table td[data-reading-key="sp"][style*="oklch(74%"] {
+  color: var(--color-down) !important;
+}
+
+.balance-bar i,
+.heat-winners,
+.percentile-meter .heat-winners,
+.flow-dot.positive,
+.bm-balance-track i,
+.db-balance i:first-child,
+.ll-band i,
+.ep-split i,
+.ep-day-bars i {
+  background: var(--color-up) !important;
+}
+
+.heat-losers,
+.percentile-meter .heat-losers,
+.flow-dot.negative,
+.bm-balance-track em,
+.db-balance i:last-child,
+.ll-band[data-ll-band="below"] i,
+.ep-split,
+.ep-day-bars i + i {
+  background: var(--color-down) !important;
+}
+
+.heat-meter:before { background: linear-gradient(90deg, var(--color-up), transparent) !important; }
+.heat-meter:after { background: linear-gradient(-90deg, var(--color-down), transparent) !important; }
+.heat-winners span { color: var(--color-paper) !important; }
+.heat-losers span { color: var(--color-ink) !important; }
+
+.cot-row.positive,
+.cot-market.positive { border-color: var(--color-up) !important; }
+.cot-row.negative,
+.cot-market.negative { border-color: var(--color-down) !important; }
+
+.bm-console .bm-stockbee-table td.sb-green { background: color-mix(in oklch, var(--color-up) 16%, transparent) !important; }
+.bm-console .bm-stockbee-table td.sb-dark-green {
+  background: color-mix(in oklch, var(--color-up) 36%, transparent) !important;
+  color: var(--color-ink) !important;
+}
+.bm-console .bm-stockbee-table td.sb-red { background: color-mix(in oklch, var(--color-down) 25%, transparent) !important; }
+.bm-console .bm-stockbee-table td.sb-soft-red { background: color-mix(in oklch, var(--color-down) 10%, transparent) !important; }
+
+.q-three,
+.bm-sp-context b,
+.bm-oscillator-row .bm-hover-key:last-of-type b,
+.bm-method a,
+.db-source span {
+  color: var(--color-accent) !important;
+}
+
+.flow-dot.outlier { box-shadow: 0 0 0 2px var(--color-accent), 0 0 0 4px var(--color-paper) !important; }
+.bm-terminal .bm-pulse-stage { border-top-color: var(--color-up) !important; }
+.bm-terminal .bm-pressure-stage { border-top-color: var(--color-accent) !important; }
+
+.workspace #page-menu-button:hover,
+.workspace #page-menu-button[aria-expanded=true],
+.workspace #page-menu-options button.active,
+.bm-workstation [data-bm-unpin],
+.bm-console .bm-balance-row.selected,
+.bm-explorer-nav .active,
+.bm-console .bm-quick-readings > div:hover,
+.bm-console .bm-quick-readings > div:focus-visible,
+.bm-console .bm-active-description,
+.bm-console .bm-stockbee-table .bm-table-date:hover,
+.flow-rank-item.active,
+.flow-index-row.active,
+.db-findings > a:hover,
+.db-market:hover,
+.db-position:hover,
+.market-comparison tbody tr:hover,
+.flow-category-charts .market-index-card header button:hover {
+  border-color: var(--color-accent) !important;
+  color: var(--color-accent);
+}
+
+.workspace #page-menu-options button.active,
+.bm-explorer-nav .active {
+  background: var(--color-accent) !important;
+  color: var(--color-accent-ink) !important;
+}
+
+.bm-console .bm-stockbee-table td.bm-selected-cell,
+.bm-console .bm-stockbee-table td.bm-pair-hover,
+.bm-stockbee-table td[data-reading-key]:hover,
+.bm-stockbee-table td[data-reading-key]:focus-visible {
+  outline-color: var(--color-accent) !important;
+  border-color: var(--color-accent) !important;
+}
+.bm-console .bm-stockbee-table tbody tr:first-child td:first-child {
+  box-shadow: inset 3px 0 var(--color-accent) !important;
+}
+
+.ep-rank {
+  background: linear-gradient(to right, var(--color-up) 0 20%, var(--color-rule) 20% 80%, var(--color-down) 80% 100%) !important;
+}
+.ep-candle { color: var(--color-up) !important; }
+.ep-candle.down { color: var(--color-down) !important; }
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+.workspace #page-menu-button:focus-visible {
+  outline-color: var(--color-focus) !important;
+}
+
+.segments button.active,
+.detail-page .detail-controls button.active,
+.flow-group-etfs button.active {
+  background: var(--color-accent) !important;
+  color: var(--color-accent-ink) !important;
+  border-color: var(--color-accent) !important;
+}
+
+.high-liquidity { color: var(--color-liquidity) !important; }
+
+.workspace .rail .brand,
+.workspace .page-menu,
+.workspace .rail nav,
+.workspace .rail-bottom,
+.detail-page .rail,
+.platform-bar { display: none !important; }
+
+.workspace .rail {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 8px 24px !important;
+  justify-content: flex-end !important;
+}
+.workspace .rail:not(:has(#header-date-controls > *)) { display: none !important; }
+
+.detail-page main { margin-left: 0 !important; }
+.detail-heading a { color: var(--color-accent); }
