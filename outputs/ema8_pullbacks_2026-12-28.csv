@@ -1,0 +1,5 @@
+name,close,ema8w,dist_to_ema8w_pct,ema8w_slope_pct,off_8w_high_pct,tagged_ema8w,ema8w_rising,signal,tradingview_url,description,exchange,industry,Perf.1M,Perf.3M,Perf.6M
+GCT,65.32,65.1786,0.22,0.062,10.9,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:GCT&interval=D,GigaCloud Technology Inc,NASDAQ,Wholesale Distributors,0.6626598859608455,20.94056656174782,106.90528983211907
+ATRC,60.19,59.6957,0.83,0.237,10.47,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:ATRC&interval=D,"AtriCure, Inc.",NASDAQ,Medical Specialties,6.436781609195403,-1.08463434675432,112.68551236749114
+SG,12.28,12.081,1.65,0.473,15.25,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:SG&interval=D,"Sweetgreen, Inc.",NYSE,Restaurants,1.4876033057851217,49.11961141469339,38.914027149321264
+VIA,42.12,41.4373,1.65,0.473,12.92,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:VIA&interval=D,"Via Transportation, Inc.",NYSE,Packaged Software,-8.375027191646728,40.869565217391305,174.57627118644066

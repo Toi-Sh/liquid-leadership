@@ -1,0 +1,6 @@
+name,description,exchange,industry,close,change,volume,earn_yoy,sales_yoy,Perf.1M,sma10_rising,sma20_rising,tradingview_url
+QNT,Quantinuum Inc.,NASDAQ,Computer Processing Hardware,64.02,2.2847100175746804,1421330,75.15236160487558,329.3168880455408,117.45923913043478,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:QNT&interval=D
+LSCC,Lattice Semiconductor Corporation,NASDAQ,Semiconductors,185.4,0.8156606851549755,1663486,285.64356435643566,118.25060555384744,71.66666666666667,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:LSCC&interval=D
+P,"Everpure, Inc.",NYSE,Computer Peripherals,140.69,1.0776636252604352,1182457,80.56782334384859,51.359475267327696,44.690697794004215,True,True,https://www.tradingview.com/chart/?symbol=NYSE:P&interval=D
+APP,Applovin Corporation,NASDAQ,Packaged Software,505.65,1.8449515599508484,2168188,75.4152552748643,55.49786661637172,35.43773185659375,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:APP&interval=D
+BW,"Babcock & Wilcox Enterprises, Inc.",NYSE,Electronic Equipment/Instruments,4.54,1.3392857142857053,2391988,69.20040437105858,108.86544179966387,14.35768261964735,True,True,https://www.tradingview.com/chart/?symbol=NYSE:BW&interval=D
