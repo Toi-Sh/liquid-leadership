@@ -1,0 +1,638 @@
+theme,symbol,description,close,today,1w,1m,3m,6m,ytd
+GPUs,NVDA,NVIDIA Corporation,136.67,-2.46,2.06,-7.23,-40.57,-30.67,-28.01
+GPUs,AMD,"Advanced Micro Devices, Inc.",473.05,-0.82,0.65,8.92,-22.79,-12.1,116.1
+GPUs,AVGO,Broadcom Inc.,393.69,-1.08,2.17,21.87,11.8,7.65,11.6
+GPUs,MRVL,"Marvell Technology, Inc.",157.96,-1.04,-0.03,9.16,-40.41,-41.39,82.11
+GPUs,ARM,Arm Holdings plc,175.4,-2.44,-4.79,-0.35,-40.38,-47.99,55.46
+GPUs,ALAB,"Astera Labs, Inc.",195.03,-1.38,-4.59,-8.78,-45.91,-54.96,13.6
+GPUs,CRDO,Credo Technology Group Holding Ltd,88.23,-1.45,-3.78,-26.16,-55.24,-66.07,-40.55
+GPUs,AMBA,"Ambarella, Inc.",31.22,-0.67,-3.64,-12.72,-55.09,-64.56,-57.13
+CPUs,INTC,Intel Corporation,56.57,-1.62,1.11,-2.63,-52.35,-56.12,49.77
+CPUs,AMD,"Advanced Micro Devices, Inc.",473.05,-0.82,0.65,8.92,-22.79,-12.1,116.1
+CPUs,ARM,Arm Holdings plc,175.4,-2.44,-4.79,-0.35,-40.38,-47.99,55.46
+CPUs,QCOM,QUALCOMM Incorporated,160.38,-1.66,-0.22,-11.62,-13.39,-11.96,-7.72
+CPUs,AVGO,Broadcom Inc.,393.69,-1.08,2.17,21.87,11.8,7.65,11.6
+CPUs,IBM,International Business Machines Corporation,285.59,0.38,1.45,15.62,23.76,0.87,-4.02
+Memory,MU,"Micron Technology, Inc.",698.22,-1.98,-8.25,3.48,-33.76,-32.96,136.58
+Memory,WDC,Western Digital Corporation,352.82,0.55,0.46,13.52,-21.91,-40.75,99.11
+Memory,SNDK,Sandisk Corporation,85.55,-1.12,0.78,-5.78,-60.56,-66.51,180.09
+Memory,STX,Seagate Technology Holdings PLC,606.58,0.63,3.84,11.85,-33.43,-32.66,115.12
+Memory,SIMO,Silicon Motion Technology Corporation,152.81,0.31,-0.77,-2.34,-45.31,-52.02,61.62
+Memory,RMBS,"Rambus, Inc.",92.63,-0.97,-0.9,22.32,-13.36,-25.42,-2.92
+HBM,MU,"Micron Technology, Inc.",698.22,-1.98,-8.25,3.48,-33.76,-32.96,136.58
+HBM,AMKR,"Amkor Technology, Inc.",29.83,-1.34,-0.2,-15.35,-43.39,-62.48,-27.33
+HBM,ASX,"ASE Technology Holding Co., Ltd.",30.63,-0.71,0.62,-7.65,-30.82,-31.53,83.74
+HBM,FORM,"FormFactor, Inc.",71.07,-1.03,-3.82,-7.65,-52.45,-51.7,22.85
+HBM,CAMT,Camtek Ltd.,77.84,-2.19,-2.11,-23.57,-50.28,-49.94,-29.59
+HBM,NVMI,Nova Ltd.,283.78,-1.16,0.71,-9.91,-26.4,-43.3,-15.54
+NAND,SNDK,Sandisk Corporation,85.55,-1.12,0.78,-5.78,-60.56,-66.51,180.09
+NAND,MU,"Micron Technology, Inc.",698.22,-1.98,-8.25,3.48,-33.76,-32.96,136.58
+NAND,SIMO,Silicon Motion Technology Corporation,152.81,0.31,-0.77,-2.34,-45.31,-52.02,61.62
+MLCC,VSH,"Vishay Intertechnology, Inc.",25.51,-1.73,0.59,4.61,-22.79,-49.5,72.02
+MLCC,KN,Knowles Corporation,33.76,-0.94,-1.37,3.08,-10.33,-16.44,55.43
+MLCC,BELFB,Bel Fuse Inc.,198.3,-2.16,-0.42,-10.74,-18.89,-37.64,16.2
+MLCC,CTS,CTS Corporation,60.61,-1.25,1.15,1.54,3.18,-4.08,40.69
+MLCC,VPG,"Vishay Precision Group, Inc.",51.15,-1.97,-2.01,6.67,-30.37,-64.18,31.83
+MLCC,LFUS,"Littelfuse, Inc.",387.82,-1.28,0.29,0.48,-8.48,-11.82,52.62
+Semi Testing,TER,"Teradyne, Inc.",217.18,-1.42,-0.91,-5.11,-46.1,-49.19,8.98
+Semi Testing,KLAC,KLA Corporation,137.29,-1.53,0.95,-5.28,-30.2,-48.39,8.99
+Semi Testing,ONTO,Onto Innovation Inc.,168.72,0.92,1.36,-8.19,-46.6,-51.62,3.76
+Semi Testing,COHU,"Cohu, Inc.",37.7,-1.44,-2.66,-4.89,-44.85,-45.08,57.48
+Semi Testing,FORM,"FormFactor, Inc.",71.07,-1.03,-3.82,-7.65,-52.45,-51.7,22.85
+Semi Testing,AEHR,Aehr Test Systems,45.57,-3.0,-11.65,1.27,-54.26,-45.96,116.79
+Semi Testing,CAMT,Camtek Ltd.,77.84,-2.19,-2.11,-23.57,-50.28,-49.94,-29.59
+Semi Testing,NVMI,Nova Ltd.,283.78,-1.16,0.71,-9.91,-26.4,-43.3,-15.54
+Semi Equipment,AMAT,"Applied Materials, Inc.",291.13,-2.32,-1.61,-11.19,-43.65,-55.67,9.0
+Semi Equipment,LRCX,Lam Research Corporation,175.84,-2.97,-0.82,-10.95,-47.04,-55.04,-1.13
+Semi Equipment,ASML,ASML Holding N.V. - New York Registry Shares,1367.67,-0.55,2.08,2.62,-23.98,-25.83,20.63
+Semi Equipment,KLAC,KLA Corporation,137.29,-1.53,0.95,-5.28,-30.2,-48.39,8.99
+Semi Equipment,TER,"Teradyne, Inc.",217.18,-1.42,-0.91,-5.11,-46.1,-49.19,8.98
+Semi Equipment,ONTO,Onto Innovation Inc.,168.72,0.92,1.36,-8.19,-46.6,-51.62,3.76
+Semi Equipment,MKSI,MKS Inc.,186.99,-0.91,-1.58,-3.85,-29.59,-54.17,13.64
+Semi Equipment,ACLS,"Axcelis Technologies, Inc.",95.31,0.19,0.25,-10.02,-28.67,-46.04,16.79
+Semi Equipment,CAMT,Camtek Ltd.,77.84,-2.19,-2.11,-23.57,-50.28,-49.94,-29.59
+Semi Equipment,VECO,Veeco Instruments Inc.,36.42,0.36,2.65,-7.33,-29.87,-47.76,24.73
+Semi Equipment,NVMI,Nova Ltd.,283.78,-1.16,0.71,-9.91,-26.4,-43.3,-15.54
+Foundry,TSM,Taiwan Semiconductor Manufacturing Company Ltd.,341.38,-0.35,0.54,-6.73,-25.34,-24.23,9.42
+Foundry,GFS,GlobalFoundries Inc.,38.0,0.03,1.85,-0.78,-20.7,-50.95,6.92
+Foundry,UMC,United Microelectronics Corporation (NEW),12.38,-0.96,-0.64,-10.81,-50.18,-52.49,57.71
+Foundry,INTC,Intel Corporation,56.57,-1.62,1.11,-2.63,-52.35,-56.12,49.77
+Foundry,ASX,"ASE Technology Holding Co., Ltd.",30.63,-0.71,0.62,-7.65,-30.82,-31.53,83.74
+Foundry,TSEM,Tower Semiconductor Ltd.,127.83,-1.27,-3.52,-3.82,-45.9,-47.25,6.09
+Advanced Packaging,AMKR,"Amkor Technology, Inc.",29.83,-1.34,-0.2,-15.35,-43.39,-62.48,-27.33
+Advanced Packaging,ASX,"ASE Technology Holding Co., Ltd.",30.63,-0.71,0.62,-7.65,-30.82,-31.53,83.74
+Advanced Packaging,TSEM,Tower Semiconductor Ltd.,127.83,-1.27,-3.52,-3.82,-45.9,-47.25,6.09
+Advanced Packaging,ONTO,Onto Innovation Inc.,168.72,0.92,1.36,-8.19,-46.6,-51.62,3.76
+Advanced Packaging,CAMT,Camtek Ltd.,77.84,-2.19,-2.11,-23.57,-50.28,-49.94,-29.59
+Advanced Packaging,FORM,"FormFactor, Inc.",71.07,-1.03,-3.82,-7.65,-52.45,-51.7,22.85
+Advanced Packaging,KLIC,"Kulicke and Soffa Industries, Inc.",54.6,-1.57,-1.32,-12.2,-42.23,-59.12,16.64
+Analog Semis,TXN,Texas Instruments Incorporated,287.08,-1.69,-0.35,0.22,1.97,-4.3,64.08
+Analog Semis,ADI,"Analog Devices, Inc.",354.56,-1.14,0.72,1.3,-10.68,-9.28,28.9
+Analog Semis,MCHP,Microchip Technology Incorporated,65.9,-2.18,0.67,5.99,-15.52,-26.0,0.98
+Analog Semis,NXPI,NXP Semiconductors N.V.,266.3,-1.06,1.73,4.46,11.59,-5.41,20.71
+Analog Semis,ON,ON Semiconductor Corporation,66.52,-1.52,-1.06,-1.31,-13.11,-29.79,20.4
+Analog Semis,MPWR,"Monolithic Power Systems, Inc.",1405.98,-1.41,1.15,7.81,3.38,5.49,51.57
+Analog Semis,ALGM,"Allegro MicroSystems, Inc.",31.5,-2.72,-3.99,7.78,-13.34,-50.3,16.67
+Analog Semis,DIOD,Diodes Incorporated,80.2,-0.99,1.61,-2.4,-16.61,-24.15,58.91
+Analog Semis,POWI,"Power Integrations, Inc.",45.19,-2.46,4.93,2.73,-12.76,-43.65,24.28
+Analog Semis,MTSI,"MACOM Technology Solutions Holdings, Inc.",229.15,-0.6,-8.15,5.72,-19.6,-34.27,31.11
+Analog Semis,SMTC,Semtech Corporation,106.79,-0.24,-7.53,5.32,-40.72,-27.4,41.67
+Analog Semis,SLAB,"Silicon Laboratories, Inc.",223.1,-0.09,-0.62,0.65,0.71,2.25,67.97
+Power Semis,ON,ON Semiconductor Corporation,66.52,-1.52,-1.06,-1.31,-13.11,-29.79,20.4
+Power Semis,MPWR,"Monolithic Power Systems, Inc.",1405.98,-1.41,1.15,7.81,3.38,5.49,51.57
+Power Semis,NVTS,Navitas Semiconductor Corporation,6.71,-2.33,-4.82,-9.57,-41.9,-59.14,-10.53
+Power Semis,ALGM,"Allegro MicroSystems, Inc.",31.5,-2.72,-3.99,7.78,-13.34,-50.3,16.67
+Power Semis,STM,STMicroelectronics N.V.,44.28,-1.12,-0.96,6.24,-16.01,-39.33,60.9
+Power Semis,TXN,Texas Instruments Incorporated,287.08,-1.69,-0.35,0.22,1.97,-4.3,64.08
+Power Semis,DIOD,Diodes Incorporated,80.2,-0.99,1.61,-2.4,-16.61,-24.15,58.91
+Power Semis,POWI,"Power Integrations, Inc.",45.19,-2.46,4.93,2.73,-12.76,-43.65,24.28
+Power Semis,WOLF,"Wolfspeed, Inc.",27.55,6.33,4.55,43.19,-4.07,-38.37,53.48
+Power Semis,AOSL,Alpha and Omega Semiconductor Limited,23.71,-1.74,0.85,-7.02,-13.88,-45.77,16.28
+RF Semis,QCOM,QUALCOMM Incorporated,160.38,-1.66,-0.22,-11.62,-13.39,-11.96,-7.72
+RF Semis,SWKS,"Skyworks Solutions, Inc.",77.56,-1.24,-1.01,-11.72,-10.03,17.07,20.87
+RF Semis,MTSI,"MACOM Technology Solutions Holdings, Inc.",229.15,-0.6,-8.15,5.72,-19.6,-34.27,31.11
+RF Semis,NXPI,NXP Semiconductors N.V.,266.3,-1.06,1.73,4.46,11.59,-5.41,20.71
+RF Semis,STM,STMicroelectronics N.V.,44.28,-1.12,-0.96,6.24,-16.01,-39.33,60.9
+Optical,COHR,Coherent Corp.,244.52,-1.48,0.55,5.4,-15.68,-31.71,30.06
+Optical,LITE,Lumentum Holdings Inc.,620.41,-1.04,0.22,16.18,-36.69,-20.21,63.53
+Optical,AAOI,"Applied Optoelectronics, Inc.",30.1,-2.34,-3.18,-28.42,-69.8,-77.84,-17.18
+Optical,CIEN,Ciena Corporation,261.11,-1.46,-2.99,-2.35,-26.49,-42.51,8.34
+Optical,FN,Fabrinet,335.39,-1.49,-2.99,7.81,-20.22,-38.23,-27.83
+Optical,CRDO,Credo Technology Group Holding Ltd,88.23,-1.45,-3.78,-26.16,-55.24,-66.07,-40.55
+Optical,ALAB,"Astera Labs, Inc.",195.03,-1.38,-4.59,-8.78,-45.91,-54.96,13.6
+Optical,MTSI,"MACOM Technology Solutions Holdings, Inc.",229.15,-0.6,-8.15,5.72,-19.6,-34.27,31.11
+Optical,VIAV,Viavi Solutions Inc.,32.56,0.34,-3.35,12.39,-22.97,-29.83,80.39
+Optical,NOVT,Novanta Inc.,140.98,-2.04,2.06,19.32,-0.93,-13.74,17.59
+EDA Software,SNPS,"Synopsys, Inc.",411.41,-1.97,-2.05,-2.96,-12.06,-8.81,-14.1
+EDA Software,CDNS,"Cadence Design Systems, Inc.",272.15,-2.46,-1.34,-10.7,-19.8,-27.48,-13.79
+EDA Software,ARM,Arm Holdings plc,175.4,-2.44,-4.79,-0.35,-40.38,-47.99,55.46
+EDA Software,KEYS,Keysight Technologies Inc.,299.63,-0.9,-3.87,5.13,-18.4,-9.64,45.94
+EDA Software,PDFS,"PDF Solutions, Inc.",33.52,-1.18,0.6,-6.24,-34.8,-49.7,14.79
+PCB and EMS,TTMI,"TTM Technologies, Inc.",67.0,-0.23,-2.05,2.99,-44.84,-62.41,-4.1
+PCB and EMS,FLEX,Flex Ltd.,85.99,-1.6,2.72,19.48,-22.82,-43.58,39.96
+PCB and EMS,CLS,"Celestica, Inc.",225.45,-1.4,0.73,9.13,-37.8,-36.31,-24.37
+PCB and EMS,SANM,Sanmina Corporation,171.99,-1.43,-2.79,15.63,-20.58,-30.2,11.75
+PCB and EMS,JBL,Jabil Inc.,293.89,-0.72,-1.1,22.02,-0.0,-21.04,27.07
+PCB and EMS,PLXS,Plexus Corp.,190.73,-0.85,-0.15,-3.94,-26.91,-33.78,29.55
+PCB and EMS,ROG,Rogers Corporation,116.77,-2.6,-1.92,-3.26,-24.1,-25.35,26.22
+Connectors,APH,Amphenol Corporation,77.75,-0.8,0.91,1.28,-8.53,-8.53,13.4
+Connectors,TEL,TE Connectivity plc,216.72,-1.21,0.2,-1.49,3.89,7.59,-5.94
+Connectors,FN,Fabrinet,335.39,-1.49,-2.99,7.81,-20.22,-38.23,-27.83
+Connectors,GLW,Corning Incorporated,104.44,-1.39,-0.75,-2.55,-32.13,-53.35,17.47
+Connectors,BDC,Belden Inc,101.61,-1.04,0.0,-2.96,-5.99,-14.2,-12.64
+Connectors,LFUS,"Littelfuse, Inc.",387.82,-1.28,0.29,0.48,-8.48,-11.82,52.62
+Connectors,ITT,ITT Inc.,225.78,-1.48,-1.28,1.61,12.45,19.15,29.08
+Semi Materials,ENTG,"Entegris, Inc.",141.54,-1.48,-0.02,1.83,-9.04,-14.22,64.28
+Semi Materials,MKSI,MKS Inc.,186.99,-0.91,-1.58,-3.85,-29.59,-54.17,13.64
+Semi Materials,ASYS,"Amtech Systems, Inc.",13.51,-1.67,1.35,14.59,-19.49,-34.39,6.46
+Semi Materials,UCTT,"Ultra Clean Holdings, Inc.",34.9,-1.44,-4.04,-6.26,-57.25,-73.2,33.51
+Semi Materials,PLAB,"Photronics, Inc.",19.68,-0.2,5.81,-27.54,-36.25,-35.33,-40.53
+Semi Materials,AXTI,AXT Inc,32.31,-1.55,-4.3,-14.97,-58.63,-49.13,87.85
+Semi Materials,ICHR,Ichor Holdings,26.71,-2.13,-5.62,-1.58,-56.86,-76.41,39.19
+Robotics,ISRG,"Intuitive Surgical, Inc.",429.76,-0.63,-1.01,-0.16,5.06,4.87,-24.18
+Robotics,SYM,Symbotic Inc.,32.13,-1.77,-5.58,-18.18,-23.84,-28.92,-47.17
+Robotics,ROK,"Rockwell Automation, Inc.",398.02,-1.52,-0.06,-0.97,-8.42,-17.42,1.54
+Robotics,CGNX,Cognex Corporation,47.9,-2.22,-1.2,-3.0,-21.22,-32.83,31.49
+Robotics,TER,"Teradyne, Inc.",217.18,-1.42,-0.91,-5.11,-46.1,-49.19,8.98
+Robotics,PATH,"UiPath, Inc.",9.14,-0.22,0.99,-27.17,-30.07,-19.54,-44.61
+Robotics,ZBRA,Zebra Technologies Corporation,325.77,-1.94,1.09,-2.4,-13.76,21.62,32.25
+Robotics,SERV,Serve Robotics Inc.,2.17,-5.24,3.83,-15.4,-53.43,-66.92,-79.93
+Industrial Automation,ROK,"Rockwell Automation, Inc.",398.02,-1.52,-0.06,-0.97,-8.42,-17.42,1.54
+Industrial Automation,EMR,Emerson Electric Company,162.81,-1.3,0.48,-0.76,6.17,15.81,22.2
+Industrial Automation,HON,Honeywell International Inc.,233.21,-1.26,1.45,1.06,10.56,4.92,13.69
+Industrial Automation,ETN,"Eaton Corporation, PLC",331.14,-0.61,0.35,-0.16,-22.92,-18.99,2.45
+Industrial Automation,CGNX,Cognex Corporation,47.9,-2.22,-1.2,-3.0,-21.22,-32.83,31.49
+Industrial Automation,ZBRA,Zebra Technologies Corporation,325.77,-1.94,1.09,-2.4,-13.76,21.62,32.25
+Industrial Automation,IR,Ingersoll Rand Inc.,83.69,-1.61,-0.92,-2.4,11.72,2.85,4.84
+Industrial Automation,PH,Parker-Hannifin Corporation,950.96,-0.84,0.4,3.25,-0.09,-2.62,7.87
+Industrial Automation,ITW,Illinois Tool Works Inc.,276.8,-1.68,-0.13,-3.03,7.86,2.08,12.22
+Humanoid Robots,TSLA,"Tesla, Inc.",387.54,0.86,-1.05,-6.62,8.61,-9.46,-15.35
+Humanoid Robots,SERV,Serve Robotics Inc.,2.17,-5.24,3.83,-15.4,-53.43,-66.92,-79.93
+Humanoid Robots,SYM,Symbotic Inc.,32.13,-1.77,-5.58,-18.18,-23.84,-28.92,-47.17
+Humanoid Robots,RR,Richtech Robotics Inc.,0.65,-4.75,-6.14,-1.4,-58.12,-68.89,-80.44
+Humanoid Robots,PATH,"UiPath, Inc.",9.14,-0.22,0.99,-27.17,-30.07,-19.54,-44.61
+Humanoid Robots,CGNX,Cognex Corporation,47.9,-2.22,-1.2,-3.0,-21.22,-32.83,31.49
+Agentic AI,PLTR,Palantir Technologies Inc.,212.92,2.11,3.57,22.81,12.01,65.07,17.44
+Agentic AI,PATH,"UiPath, Inc.",9.14,-0.22,0.99,-27.17,-30.07,-19.54,-44.61
+Agentic AI,NOW,"ServiceNow, Inc.",81.02,0.96,2.91,-11.98,-41.73,-23.72,-47.07
+Agentic AI,CRM,"Salesforce, Inc.",152.95,-2.14,-1.2,-22.0,-34.99,-6.17,-42.28
+Agentic AI,SNOW,Snowflake Inc.,306.89,1.08,4.63,9.21,-10.15,19.61,39.56
+Agentic AI,DDOG,"Datadog, Inc.",202.44,3.79,4.18,19.83,-27.38,-22.66,47.5
+Agentic AI,MDB,"MongoDB, Inc.",285.37,2.04,1.47,-12.52,-19.04,-20.4,-32.46
+Agentic AI,GTLB,GitLab Inc.,54.32,2.14,1.49,18.86,12.74,70.39,43.02
+Agentic AI,AI,"C3.ai, Inc.",4.77,-1.45,-1.04,-53.6,-56.56,-49.59,-64.87
+Agentic AI,SOUN,"SoundHound AI, Inc.",2.55,-4.85,-1.16,-8.04,-57.85,-62.03,-75.22
+Agentic AI,BBAI,"BigBear.ai, Inc.",1.58,-7.06,-3.66,-7.06,-40.82,-56.71,-71.79
+Agentic AI,ESTC,Elastic N.V.,82.87,4.79,5.53,-2.49,-11.43,41.78,9.85
+Edge AI,QCOM,QUALCOMM Incorporated,160.38,-1.66,-0.22,-11.62,-13.39,-11.96,-7.72
+Edge AI,ARM,Arm Holdings plc,175.4,-2.44,-4.79,-0.35,-40.38,-47.99,55.46
+Edge AI,AMBA,"Ambarella, Inc.",31.22,-0.67,-3.64,-12.72,-55.09,-64.56,-57.13
+Edge AI,LSCC,Lattice Semiconductor Corporation,179.83,-0.46,-2.81,68.87,42.51,22.73,138.12
+Edge AI,SYNA,Synaptics Incorporated,116.61,-0.23,-0.7,-0.82,15.32,-7.36,54.0
+Edge AI,CRUS,"Cirrus Logic, Inc.",105.49,-1.71,-2.78,-13.44,-12.08,-28.0,-12.28
+Edge AI,NXPI,NXP Semiconductors N.V.,266.3,-1.06,1.73,4.46,11.59,-5.41,20.71
+Edge AI,STM,STMicroelectronics N.V.,44.28,-1.12,-0.96,6.24,-16.01,-39.33,60.9
+Edge AI,INTC,Intel Corporation,56.57,-1.62,1.11,-2.63,-52.35,-56.12,49.77
+Edge AI,POWI,"Power Integrations, Inc.",45.19,-2.46,4.93,2.73,-12.76,-43.65,24.28
+Wearable AI,SNAP,Snap Inc.,5.9,5.73,1.55,13.24,7.66,24.47,-28.31
+Wearable AI,GRMN,Garmin Ltd.,287.82,0.73,3.25,-0.06,0.41,20.64,41.32
+Wearable AI,VUZI,Vuzix Corporation,1.18,-2.48,-9.92,-8.67,-60.4,-57.25,-68.95
+Wearable AI,KOPN,Kopin Corporation,2.61,-1.51,-6.45,-9.84,-43.38,-39.02,9.21
+Wearable Platforms,META,"Meta Platforms, Inc.",705.19,-2.34,-4.06,11.79,-3.2,16.01,6.41
+Wearable Platforms,AAPL,Apple Inc.,339.98,-1.0,-0.73,-5.31,3.02,15.59,24.88
+Wearable Platforms,QCOM,QUALCOMM Incorporated,160.38,-1.66,-0.22,-11.62,-13.39,-11.96,-7.72
+Routers,CSCO,"Cisco Systems, Inc.",137.38,1.8,5.39,40.28,27.16,17.39,79.24
+Routers,ANET,"Arista Networks, Inc.",233.24,0.22,4.1,30.51,13.95,40.2,73.99
+Routers,HPE,Hewlett Packard Enterprise Company,49.44,0.69,2.66,14.34,-24.55,13.66,103.62
+Routers,NOK,Nokia Corporation Sponsored,8.26,0.24,1.72,7.13,-18.34,-34.76,25.34
+Routers,ERIC,Ericsson,10.66,0.19,0.57,2.3,16.38,-2.91,10.01
+Routers,CIEN,Ciena Corporation,261.11,-1.46,-2.99,-2.35,-26.49,-42.51,8.34
+Routers,FFIV,"F5, Inc.",465.82,1.94,4.2,42.45,3.76,10.29,82.08
+Routers,EXTR,"Extreme Networks, Inc.",35.48,2.48,8.97,35.78,62.01,13.86,110.94
+Routers,CALX,"Calix, Inc",36.5,-0.84,0.5,7.51,5.71,-1.51,-31.62
+Routers,VIAV,Viavi Solutions Inc.,32.56,0.34,-3.35,12.39,-22.97,-29.83,80.39
+Neoclouds,CRWV,"CoreWeave, Inc.",53.82,-4.68,3.74,24.7,-38.54,-37.61,-27.2
+Neoclouds,NBIS,Nebius Group N.V.,88.2,-3.19,-4.04,-1.49,-62.66,-62.15,1.4
+Neoclouds,IREN,IREN Limited,13.04,-7.65,6.8,-4.36,-68.01,-69.34,-66.57
+Neoclouds,CORZ,"Core Scientific, Inc.",10.84,-4.79,-0.05,-5.12,-32.28,-54.76,-26.69
+Neoclouds,WULF,TeraWulf Inc.,9.79,-7.73,-0.1,-9.94,-34.38,-58.32,-16.36
+Neoclouds,APLD,Applied Digital Corporation,10.94,-6.42,4.09,-16.49,-55.24,-69.19,-56.78
+Neoclouds,HUT,Hut 8 Corp.,53.35,-7.19,-4.44,1.46,-37.94,-50.07,11.49
+Neoclouds,CIFR,Cipher Digital Inc.,6.41,-6.42,-2.06,12.06,-59.25,-71.92,-57.18
+Neoclouds,GDS,GDS Holdings Limited,12.84,-1.98,-3.6,-5.87,-59.51,-57.89,-64.82
+Hyperscalers,MSFT,Microsoft Corporation,462.17,0.07,0.78,-6.44,-11.1,20.21,-4.59
+Hyperscalers,AMZN,"Amazon.com, Inc.",271.84,-0.78,-0.46,5.9,8.04,12.51,17.51
+Hyperscalers,GOOGL,Alphabet Inc.,282.05,-1.23,-2.64,1.29,-19.59,-21.54,-11.0
+Hyperscalers,META,"Meta Platforms, Inc.",705.19,-2.34,-4.06,11.79,-3.2,16.01,6.41
+Hyperscalers,ORCL,Oracle Corporation,113.42,-1.6,-3.18,4.8,-18.75,-20.85,-42.56
+Hyperscalers,IBM,International Business Machines Corporation,285.59,0.38,1.45,15.62,23.76,0.87,-4.02
+Data Center REITs,DLR,"Digital Realty Trust, Inc.",169.92,-0.97,-0.7,0.9,-2.81,-3.47,9.88
+Data Center REITs,EQIX,"Equinix, Inc.",1064.84,-0.67,0.72,6.75,5.77,3.52,38.98
+Data Center REITs,IRM,Iron Mountain Incorporated (Delaware),114.96,0.45,1.56,9.25,3.83,-5.62,38.51
+Data Center Power,VRT,"Vertiv Holdings, LLC",180.58,-1.56,0.69,-2.12,-25.66,-41.71,6.56
+Data Center Power,ETN,"Eaton Corporation, PLC",331.14,-0.61,0.35,-0.16,-22.92,-18.99,2.45
+Data Center Power,GEV,GE Vernova Inc.,807.05,-0.28,1.39,6.65,-14.82,-29.14,22.06
+Data Center Power,PWR,"Quanta Services, Inc.",669.24,0.0,1.99,13.03,4.19,-3.44,57.49
+Data Center Power,HUBB,Hubbell Inc,440.29,-1.15,1.91,0.19,-3.22,-9.79,-1.66
+Data Center Power,FIX,"Comfort Systems USA, Inc.",1174.53,-0.78,0.58,1.06,-29.16,-37.42,25.16
+Data Center Power,EME,"EMCOR Group, Inc.",684.75,-0.49,1.14,5.31,-9.24,-14.9,11.07
+Data Center Power,POWL,"Powell Industries, Inc.",157.2,-2.73,-5.23,-2.96,-15.42,-40.65,45.56
+Data Center Power,MOD,"Modexus Solutions, Inc.",253.54,-0.09,0.21,77.3,46.75,11.72,102.14
+Data Center Power,TT,Trane Technologies plc,389.77,-0.68,-0.87,-4.86,-13.87,-19.54,-0.28
+Cybersecurity,CRWD,"CrowdStrike Holdings, Inc.",272.1,3.41,7.47,22.23,3.22,42.27,129.62
+Cybersecurity,PANW,"Palo Alto Networks, Inc.",522.92,3.0,5.7,37.97,32.05,48.77,182.95
+Cybersecurity,ZS,"Zscaler, Inc.",304.39,3.64,7.45,24.38,50.2,109.78,34.26
+Cybersecurity,FTNT,"Fortinet, Inc.",214.82,3.27,9.32,52.98,19.98,35.41,168.63
+Cybersecurity,NET,"Cloudflare, Inc.",417.01,4.9,8.31,34.65,19.14,72.32,109.66
+Cybersecurity,S,"SentinelOne, Inc.",39.41,7.74,15.91,53.71,63.39,124.56,160.99
+Cybersecurity,OKTA,"Okta, Inc.",254.05,4.76,12.28,20.4,20.96,81.03,191.51
+Cybersecurity,TENB,"Tenable Holdings, Inc.",62.28,4.65,13.7,29.97,67.87,64.37,162.78
+Cybersecurity,QLYS,"Qualys, Inc.",256.69,3.88,9.32,24.6,35.87,78.95,93.58
+Cybersecurity,CHKP,Check Point Software Technologies Ltd.,195.93,3.28,8.85,16.23,50.72,45.29,5.48
+Cybersecurity,RPD,"Rapid7, Inc.",23.9,5.01,18.85,38.63,92.43,165.56,57.13
+Cybersecurity,GEN,Gen Digital Inc.,34.86,4.59,7.1,15.97,55.0,33.21,28.02
+AI Servers,SMCI,"Super Micro Computer, Inc.",26.07,-1.03,0.89,7.57,-36.24,-7.06,-12.98
+AI Servers,DELL,Dell Technologies Inc.,359.36,0.61,5.09,10.36,-33.57,-13.63,179.88
+AI Servers,HPE,Hewlett Packard Enterprise Company,49.44,0.69,2.66,14.34,-24.55,13.66,103.62
+AI Servers,CLS,"Celestica, Inc.",225.45,-1.4,0.73,9.13,-37.8,-36.31,-24.37
+AI Servers,FN,Fabrinet,335.39,-1.49,-2.99,7.81,-20.22,-38.23,-27.83
+AI Servers,JBL,Jabil Inc.,293.89,-0.72,-1.1,22.02,-0.0,-21.04,27.07
+AI Servers,HPQ,HP Inc.,32.01,-2.05,0.47,1.52,1.27,45.1,42.01
+Autonomous Driving,TSLA,"Tesla, Inc.",387.54,0.86,-1.05,-6.62,8.61,-9.46,-15.35
+Autonomous Driving,GOOGL,Alphabet Inc.,282.05,-1.23,-2.64,1.29,-19.59,-21.54,-11.0
+Autonomous Driving,GM,General Motors Company,90.63,0.01,1.42,6.51,18.47,17.88,11.33
+Autonomous Driving,MBLY,Mobileye Global Inc.,4.58,-3.78,-4.38,2.0,-38.4,-52.73,-56.38
+Autonomous Driving,APTV,Aptiv PLC,36.66,-1.93,-0.7,-3.7,-14.74,-40.06,-43.67
+Autonomous Driving,AUR,"Aurora Innovation, Inc.",3.31,-4.48,-7.16,-17.48,-40.77,-53.19,-14.38
+Lidar,OUST,"Ouster, Inc.",27.56,-2.1,-5.29,-5.55,-31.78,-52.87,23.64
+Lidar,HSAI,Hesai Group,16.68,-0.18,-4.08,22.47,4.05,-6.03,-27.85
+Lidar,AEVA,"Aeva Technologies, Inc.",9.32,-2.51,-3.52,3.21,-34.6,-66.35,-30.65
+Lidar,INVZ,Innoviz Technologies Ltd.,2.21,-5.15,-5.15,-16.92,-69.31,-85.31,-87.72
+Lidar,MVIS,"MicroVision, Inc.",0.9,2.32,9.31,2.23,-40.03,-84.76,-92.79
+Drones,AVAV,"AeroVironment, Inc.",128.67,0.34,-7.83,35.19,-9.88,-28.62,-48.21
+Drones,KTOS,"Kratos Defense & Security Solutions, Inc.",32.31,0.51,-6.4,5.97,-24.92,-41.67,-57.79
+Drones,RC,Ready Capital Corporation,4.5,-12.62,10.29,-27.42,-61.54,-74.72,-79.55
+Drones,EH,EHang Holdings Limited,2.92,4.66,14.96,12.31,-30.81,-57.0,-78.56
+Drones,LMT,Lockheed Martin Corporation,634.31,1.11,2.58,4.17,24.86,19.91,31.26
+Drones,NOC,Northrop Grumman Corporation,587.76,0.86,1.34,5.14,21.56,11.34,3.19
+Drones,RTX,RTX Corporation,209.3,0.16,0.79,5.44,13.14,7.46,14.06
+Drones,AXON,"Axon Enterprise, Inc.",433.06,0.8,0.64,18.95,1.5,-26.23,-24.47
+Quantum Computing,IONQ,"IonQ, Inc.",33.92,5.83,5.15,32.24,-22.82,-33.63,-26.28
+Quantum Computing,RGTI,"Rigetti Computing, Inc.",10.47,-0.85,-6.77,20.48,-33.57,-44.1,-53.59
+Quantum Computing,QBTS,D-Wave Quantum Inc.,8.81,-2.0,-5.57,14.56,-47.18,-62.76,-67.3
+Quantum Computing,QUBT,Quantum Computing Inc.,5.3,-0.38,-6.71,8.16,-37.76,-44.47,-49.76
+Quantum Computing,IBM,International Business Machines Corporation,285.59,0.38,1.45,15.62,23.76,0.87,-4.02
+Quantum Computing,HON,Honeywell International Inc.,233.21,-1.26,1.45,1.06,10.56,4.92,13.69
+Quantum Computing,GOOGL,Alphabet Inc.,282.05,-1.23,-2.64,1.29,-19.59,-21.54,-11.0
+Quantum Computing,MSFT,Microsoft Corporation,462.17,0.07,0.78,-6.44,-11.1,20.21,-4.59
+GLP-1,LLY,Eli Lilly and Company,1339.25,-0.82,0.74,-4.98,15.95,12.26,24.42
+GLP-1,NVO,Novo Nordisk A/S,39.83,-1.19,1.81,-2.4,5.37,-20.05,-22.83
+GLP-1,AMGN,Amgen Inc.,472.89,-0.78,0.76,-0.59,12.13,29.65,43.84
+GLP-1,VKTX,"Viking Therapeutics, Inc.",27.42,-2.77,-1.93,-13.17,-14.1,-27.65,-22.85
+GLP-1,GPCR,Structure Therapeutics Inc.,18.74,-2.85,-6.91,2.68,-40.07,-63.56,-73.14
+GLP-1,ALT,"Altimmune, Inc.",1.36,-2.86,-6.85,-12.37,-52.28,-57.23,-62.43
+GLP-1,PFE,"Pfizer, Inc.",26.55,-0.45,0.63,-6.95,-6.66,9.94,6.29
+GLP-1,NVS,Novartis AG,150.34,-0.49,-0.31,0.17,5.71,-4.55,8.72
+GLP-1,REGN,"Regeneron Pharmaceuticals, Inc.",1038.25,-0.94,0.35,3.95,35.45,64.67,34.1
+Genomics,ILMN,"Illumina, Inc.",233.26,-0.55,0.22,12.21,-14.62,24.9,77.61
+Genomics,TXG,"10x Genomics, Inc.",71.94,-1.03,5.21,25.37,-19.44,83.15,341.08
+Genomics,PACB,"Pacific Biosciences of California, Inc.",1.67,-1.18,4.37,2.45,-28.63,-3.47,-14.36
+Genomics,TWST,Twist Bioscience Corporation,120.2,-2.32,-3.12,7.6,-37.75,15.74,278.82
+Genomics,NTRA,"Natera, Inc.",310.28,0.62,-1.79,-0.09,-24.93,11.42,35.52
+Genomics,GH,"Guardant Health, Inc.",173.77,0.13,-0.84,10.35,-1.92,1.06,69.86
+Genomics,CRSP,CRISPR Therapeutics AG,39.2,-1.66,-0.25,-7.76,-29.3,-30.22,-25.64
+Genomics,BEAM,Beam Therapeutics Inc.,26.45,-2.15,1.03,9.75,9.12,-21.79,-4.79
+Genomics,NTLA,"Intellia Therapeutics, Inc.",9.47,-1.97,1.18,-8.9,-20.95,-46.28,2.6
+AI Drug Discovery,RXRX,"Recursion Pharmaceuticals, Inc.",2.93,-3.3,-0.68,6.93,-28.01,-21.76,-29.74
+AI Drug Discovery,SDGR,"Schrodinger, Inc.",24.37,-2.36,-1.3,-2.52,-20.8,46.54,34.64
+AI Drug Discovery,ABCL,AbCellera Biologics Inc.,10.92,-0.46,-2.33,0.46,-25.13,42.56,219.3
+AI Drug Discovery,RLAY,"Relay Therapeutics, Inc.",24.87,-1.5,-2.7,31.73,38.01,39.09,197.84
+AI Drug Discovery,ABSI,Absci Corporation,7.69,-2.66,-7.57,-20.48,-28.8,-32.54,116.62
+AI Drug Discovery,CERT,"Certara, Inc.",10.72,-1.29,0.09,-2.19,15.52,59.05,19.11
+AI Drug Discovery,TEM,"Tempus AI, Inc.",64.75,-0.14,-4.99,14.21,-21.02,5.97,7.54
+Medical Devices,ISRG,"Intuitive Surgical, Inc.",429.76,-0.63,-1.01,-0.16,5.06,4.87,-24.18
+Medical Devices,SYK,Stryker Corporation,292.42,-1.1,-0.76,-12.26,6.1,-7.77,-16.76
+Medical Devices,BSX,Boston Scientific Corporation,45.33,-1.48,-1.86,0.83,4.18,3.66,-52.64
+Medical Devices,MDT,Medtronic plc.,92.99,-0.4,-0.35,-2.32,8.32,16.24,-3.18
+Medical Devices,EW,Edwards Lifesciences Corporation,104.26,-0.99,-1.97,-1.83,21.25,13.24,22.0
+Medical Devices,ABT,Abbott Laboratories,111.44,4.17,4.34,3.51,12.45,19.3,-10.63
+Medical Devices,ZBH,"Zimmer Biomet Holdings, Inc.",104.54,-0.76,-0.44,-5.71,17.88,21.87,16.19
+Medical Devices,DXCM,"DexCom, Inc.",82.01,-0.15,1.37,-3.39,-5.15,18.61,23.08
+Medical Devices,PODD,Insulet Corporation,138.88,-0.37,-0.36,-0.01,5.39,-13.64,-51.35
+Medical Devices,INSP,"Inspire Medical Systems, Inc.",55.51,1.59,2.06,1.24,-21.26,20.07,-40.01
+Medical Devices,RMD,ResMed Inc.,237.79,-0.76,-1.29,-1.53,7.72,16.56,-1.64
+Medical Devices,COO,"The Cooper Companies, Inc.",58.32,0.45,-1.53,-4.94,3.29,-19.95,-28.96
+Radiopharma,LNTH,"Lantheus Holdings, Inc.",102.43,-0.04,0.18,0.18,2.92,-6.81,53.34
+Radiopharma,LLY,Eli Lilly and Company,1339.25,-0.82,0.74,-4.98,15.95,12.26,24.42
+Radiopharma,NVS,Novartis AG,150.34,-0.49,-0.31,0.17,5.71,-4.55,8.72
+Radiopharma,AZN,AstraZeneca PLC,175.66,-0.59,-0.9,-4.27,9.26,-7.31,-5.08
+Radiopharma,TLX,Telix Pharmaceuticals Limited,8.38,-2.1,-3.34,-6.05,-23.12,-30.69,10.7
+Radiopharma,GEHC,GE HealthCare Technologies Inc.,79.27,-0.86,0.66,-6.12,21.26,21.02,-4.01
+Nuclear Power,CEG,Constellation Energy Corporation,270.99,-2.81,-3.8,12.63,3.63,13.82,-24.3
+Nuclear Power,VST,Vistra Corp.,142.48,-2.95,-3.87,14.08,2.39,-7.45,-13.06
+Nuclear Power,TLN,Talen Energy Corporation,437.03,-1.8,3.49,19.76,39.41,19.93,14.67
+Nuclear Power,NRG,"NRG Energy, Inc.",106.74,-0.81,-1.03,12.17,11.36,-24.2,-33.94
+Nuclear Power,EXC,Exelon Corporation,43.61,-1.2,-0.18,-6.35,8.44,-6.32,0.11
+Nuclear Power,DUK,Duke Energy Corporation (Holding Company),127.99,-0.71,0.27,-3.02,12.72,1.18,9.23
+Nuclear Power,SO,Southern Company (The),93.27,-0.87,0.05,-2.08,12.86,-2.58,7.0
+Nuclear Power,PEG,Public Service Enterprise Group Incorporated,74.22,-1.59,-0.54,-1.7,10.73,-7.76,-8.13
+Nuclear Power,ETR,Entergy Corporation,105.57,-1.12,0.88,-2.67,6.88,-7.0,14.04
+Nuclear Power,BWXT,"BWX Technologies, Inc.",136.92,-1.62,-1.84,16.04,-0.19,-29.31,-21.55
+Independent Power,VST,Vistra Corp.,142.48,-2.95,-3.87,14.08,2.39,-7.45,-13.06
+Independent Power,NRG,"NRG Energy, Inc.",106.74,-0.81,-1.03,12.17,11.36,-24.2,-33.94
+Independent Power,TLN,Talen Energy Corporation,437.03,-1.8,3.49,19.76,39.41,19.93,14.67
+Independent Power,CEG,Constellation Energy Corporation,270.99,-2.81,-3.8,12.63,3.63,13.82,-24.3
+Independent Power,CWEN,"Clearway Energy, Inc.",32.47,-1.96,0.4,5.39,11.47,-4.25,-3.19
+Advanced Nuclear,OKLO,Oklo Inc.,19.45,-3.86,-4.14,-6.94,-47.07,-63.16,-73.71
+Advanced Nuclear,SMR,NuScale Power Corporation,2.85,-5.0,4.78,-17.15,-64.02,-72.06,-80.43
+Advanced Nuclear,NNE,Nano Nuclear Energy Inc.,7.53,-3.46,6.81,-21.48,-52.49,-64.11,-70.06
+Advanced Nuclear,LEU,Centrus Energy Corp.,76.7,-1.84,-0.23,-9.76,-44.82,-55.15,-69.05
+Uranium,CCJ,Cameco Corporation,65.48,-1.22,-1.28,1.47,-24.54,-33.69,-29.59
+Uranium,UEC,Uranium Energy Corp.,5.48,-5.03,-1.79,-8.82,-41.64,-48.98,-54.14
+Uranium,UUUU,Energy Fuels Inc,6.64,-0.75,3.11,15.28,-39.36,-53.7,-54.71
+Uranium,DNN,Denison Mines Corp,1.91,-4.02,-4.98,-0.52,-25.97,-39.56,-30.29
+Uranium,NXE,Nexgen Energy Ltd.,7.15,-1.79,-2.12,-3.38,-20.38,-25.6,-24.26
+Uranium,LEU,Centrus Energy Corp.,76.7,-1.84,-0.23,-9.76,-44.82,-55.15,-69.05
+Uranium,URG,Ur Energy Inc,0.34,-5.85,-10.16,-31.94,-68.68,-74.9,-75.61
+Uranium,EU,enCore Energy Corp.,0.35,-4.16,-12.61,-36.36,-66.98,-74.91,-86.17
+Grid Equipment,ETN,"Eaton Corporation, PLC",331.14,-0.61,0.35,-0.16,-22.92,-18.99,2.45
+Grid Equipment,HUBB,Hubbell Inc,440.29,-1.15,1.91,0.19,-3.22,-9.79,-1.66
+Grid Equipment,PWR,"Quanta Services, Inc.",669.24,0.0,1.99,13.03,4.19,-3.44,57.49
+Grid Equipment,GEV,GE Vernova Inc.,807.05,-0.28,1.39,6.65,-14.82,-29.14,22.06
+Grid Equipment,VRT,"Vertiv Holdings, LLC",180.58,-1.56,0.69,-2.12,-25.66,-41.71,6.56
+Grid Equipment,EME,"EMCOR Group, Inc.",684.75,-0.49,1.14,5.31,-9.24,-14.9,11.07
+Grid Equipment,FIX,"Comfort Systems USA, Inc.",1174.53,-0.78,0.58,1.06,-29.16,-37.42,25.16
+Grid Equipment,MYRG,"MYR Group, Inc.",322.89,0.05,4.86,17.07,10.59,-30.17,46.21
+Grid Equipment,POWL,"Powell Industries, Inc.",157.2,-2.73,-5.23,-2.96,-15.42,-40.65,45.56
+Grid Equipment,NVT,nVent Electric plc,118.37,-1.16,0.57,7.07,-26.2,-26.05,15.1
+LNG,LNG,"Cheniere Energy, Inc.",317.86,-0.08,2.54,3.54,18.69,28.27,63.46
+LNG,WMB,"Williams Companies, Inc. (The)",74.04,-0.58,0.95,9.32,9.12,0.65,23.17
+LNG,KMI,"Kinder Morgan, Inc.",34.04,-0.18,2.53,5.55,13.28,6.34,23.83
+LNG,EPD,Enterprise Products Partners L.P.,38.2,-0.73,2.69,5.23,7.45,4.43,19.0
+LNG,ET,Energy Transfer LP,19.52,0.26,1.88,2.9,-0.91,2.79,18.66
+LNG,TRGP,"Targa Resources, Inc.",318.68,-0.46,2.78,11.91,18.52,22.22,73.36
+LNG,OKE,"ONEOK, Inc.",94.9,-0.52,3.1,7.8,11.92,9.52,29.19
+LNG,SHEL,Shell PLC,98.8,-0.45,1.83,2.62,4.69,27.24,33.44
+LNG,TTE,TotalEnergies SE,85.46,-0.78,1.98,-0.85,1.5,12.34,30.57
+LNG,EQNR,Equinor ASA,39.31,-1.06,2.91,-0.13,-4.59,23.27,64.82
+Solar,FSLR,"First Solar, Inc.",146.54,-2.05,-3.38,-1.33,-16.02,-36.86,-44.88
+Solar,ENPH,"Enphase Energy, Inc.",21.63,-2.22,1.34,0.42,-33.63,-53.85,-32.93
+Solar,SEDG,"SolarEdge Technologies, Inc.",19.94,-4.5,-3.72,-5.14,-37.22,-64.84,-33.62
+Solar,ARRY,"Array Technologies, Inc.",3.93,-4.38,3.97,-10.07,-2.96,-45.42,-58.15
+Solar,NXT,Nextpower Inc.,76.13,-1.78,1.08,2.57,-3.38,-35.03,-13.52
+Solar,RUN,Sunrun Inc.,8.34,-3.14,6.38,20.52,7.06,-36.38,-56.39
+Solar,CSIQ,Canadian Solar Inc.,4.09,-5.76,-4.44,-24.95,-64.09,-73.93,-83.17
+Solar,JKS,Jinko Holdings Limited,6.71,-7.83,-6.81,-14.3,-29.52,-58.4,-74.96
+Solar,DQ,DAQO New Energy Corp.,9.39,-6.29,-7.58,-7.12,-18.56,-26.12,-68.7
+Solar,SHLS,"Shoals Technologies Group, Inc.",6.82,-3.74,2.56,-8.03,-15.66,-31.78,-21.4
+Batteries,ALB,Albemarle Corporation,79.56,-2.51,-5.01,-3.61,-23.57,-40.89,-44.66
+Batteries,QS,QuantumScape Corporation,2.53,-2.32,-0.39,-15.81,-45.59,-67.16,-76.02
+Batteries,ENVX,Enovix Corporation,1.12,-5.88,-2.61,-15.47,-61.18,-80.98,-85.13
+Batteries,AMPX,"Amprius Technologies, Inc.",7.89,-4.48,-4.71,27.26,-17.98,-41.03,-6.63
+Batteries,TSLA,"Tesla, Inc.",387.54,0.86,-1.05,-6.62,8.61,-9.46,-15.35
+Batteries,ENS,EnerSys,126.6,-1.33,-4.55,-5.52,-30.63,-42.13,-13.73
+Batteries,FLNC,"Fluence Energy, Inc.",6.04,-2.74,-1.63,14.61,-21.35,-67.31,-70.33
+Copper,FCX,"Freeport-McMoRan, Inc.",50.03,-1.46,-1.15,-1.79,-27.06,-18.41,-3.28
+Copper,SCCO,Southern Copper Corporation,139.6,-0.93,-2.07,-5.05,-30.49,-16.51,-0.84
+Copper,TECK,Teck Resources Ltd,48.33,-0.74,-0.47,-10.37,-25.12,-19.32,-0.86
+Copper,HBM,Hudbay Minerals Inc.,18.08,-1.26,-2.64,-2.16,-31.45,-22.64,-10.85
+Copper,BHP,BHP Group Limited,74.19,-1.75,-0.9,0.56,-11.2,-10.38,20.5
+Copper,RIO,Rio Tinto Plc,76.35,-1.52,-1.51,-1.04,-17.68,-18.59,-5.89
+Copper,ERO,Ero Copper Corp.,19.23,-1.94,-3.85,-9.85,-47.22,-28.38,-33.48
+Copper,VALE,VALE S.A.,9.47,-1.76,-2.27,-8.33,-28.37,-37.12,-28.53
+Rare Earths,MP,MP Materials Corp.,42.05,-1.68,-2.24,17.39,-9.59,-22.8,-18.32
+Rare Earths,UUUU,Energy Fuels Inc,6.64,-0.75,3.11,15.28,-39.36,-53.7,-54.71
+Rare Earths,USAR,"USA Rare Earth, Inc.",6.63,-8.43,10.96,-1.04,-52.91,-67.16,-46.01
+Rare Earths,CRML,Critical Metals Corp.,3.63,-13.16,24.74,21.4,-50.0,-63.22,-48.87
+Rare Earths,METC,"Ramaco Resources, Inc.",6.49,-7.94,-7.55,4.34,-22.09,-50.34,-64.28
+Lithium,ALB,Albemarle Corporation,79.56,-2.51,-5.01,-3.61,-23.57,-40.89,-44.66
+Lithium,SQM,Sociedad Quimica y Minera S.A.,46.81,-1.78,-4.45,-3.58,-26.39,-37.05,-33.22
+Lithium,LAC,Lithium Americas Corp.,1.15,0.88,-4.96,-12.88,-56.11,-70.81,-74.16
+Lithium,SGML,Sigma Lithium Corporation,3.75,-3.85,-10.29,-10.5,-58.43,-70.11,-72.35
+Lithium,LAR,Lithium Argentina AG,3.42,-2.84,-8.8,-2.01,-37.36,-58.09,-39.68
+Lithium,ELVR,Elevra Lithium Limited - American Depository Shares,21.46,1.9,-1.65,6.55,-42.4,-69.21,-59.24
+Gold Miners,NEM,Newmont Corporation,104.77,-1.5,-1.36,-1.22,-8.74,9.33,3.74
+Gold Miners,AEM,Agnico Eagle Mines Limited,163.84,-1.7,-1.65,-4.04,-10.63,9.32,-3.76
+Gold Miners,B,Barrick Mining Corporation,34.52,-1.4,-0.78,-3.6,-15.08,-8.58,-21.8
+Gold Miners,KGC,Kinross Gold Corporation,17.83,-2.03,-2.46,-8.19,-26.08,-26.41,-37.6
+Gold Miners,AU,AngloGold Ashanti PLC,72.82,-1.9,-2.01,-8.55,-22.97,-12.99,-16.41
+Gold Miners,GFI,Gold Fields Limited,35.54,-1.22,-1.58,0.57,-1.77,0.62,-19.76
+Gold Miners,WPM,Wheaton Precious Metals Corp,132.83,-0.92,-0.37,3.6,0.02,15.78,11.62
+Gold Miners,FNV,Franco-Nevada Corporation,250.88,-0.83,-0.05,-1.61,5.43,17.24,20.28
+Gold Miners,RGLD,"Royal Gold, Inc.",250.72,-1.61,-1.87,0.49,6.6,23.48,11.93
+Gold Miners,HMY,Harmony Gold Mining Company Limited,13.78,-2.13,-3.5,-1.36,-22.01,-14.14,-31.82
+Silver Miners,PAAS,Pan American Silver Corp.,31.88,-2.48,-3.98,-7.03,-29.73,-30.39,-39.74
+Silver Miners,AG,First Majestic Silver Corp.,10.66,-2.2,-4.39,-11.46,-39.64,-39.67,-37.44
+Silver Miners,HL,Hecla Mining Company,11.03,-2.48,-3.16,-6.76,-34.85,-31.7,-43.87
+Silver Miners,CDE,"Coeur Mining, Inc.",11.2,-3.7,-7.74,-9.97,-36.25,-35.07,-39.46
+Silver Miners,EXK,Endeavour Silver Corporation,7.91,-2.71,-4.81,17.88,-7.27,-9.29,-18.62
+Silver Miners,FSM,Fortuna Mining Corp.,7.85,-2.36,-3.68,-7.97,-29.97,-10.29,-21.42
+Silver Miners,WPM,Wheaton Precious Metals Corp,132.83,-0.92,-0.37,3.6,0.02,15.78,11.62
+Silver Miners,BVN,Buenaventura Mining Company Inc.,19.85,-2.7,-3.83,-7.72,-36.48,-33.9,-30.06
+Superconductors,AMSC,American Superconductor Corporation,24.82,-2.63,-2.36,5.26,-15.15,-38.1,-16.57
+Superconductors,BRKR,Bruker Corporation,56.34,-2.02,-3.76,-2.78,-12.37,-8.24,19.39
+Superconductors,GEHC,GE HealthCare Technologies Inc.,79.27,-0.86,0.66,-6.12,21.26,21.02,-4.01
+Defense,LMT,Lockheed Martin Corporation,634.31,1.11,2.58,4.17,24.86,19.91,31.26
+Defense,RTX,RTX Corporation,209.3,0.16,0.79,5.44,13.14,7.46,14.06
+Defense,NOC,Northrop Grumman Corporation,587.76,0.86,1.34,5.14,21.56,11.34,3.19
+Defense,GD,General Dynamics Corporation,382.86,0.63,0.75,5.24,15.56,4.8,13.76
+Defense,HII,"Huntington Ingalls Industries, Inc.",323.12,-0.1,0.99,6.05,20.08,14.2,-4.98
+Defense,LHX,"L3Harris Technologies, Inc.",275.91,0.76,-0.03,3.69,16.56,-7.17,-6.15
+Defense,LDOS,"Leidos Holdings, Inc.",142.15,1.73,0.81,8.16,14.63,35.54,-20.85
+Defense,BA,Boeing Company (The),160.59,-0.17,-0.81,-3.86,-13.66,-27.33,-26.39
+Defense,HWM,Howmet Aerospace Inc.,245.71,-0.99,0.21,12.31,8.89,-9.63,19.57
+Defense,TDG,Transdigm Group Inc.,1293.24,-0.67,0.51,10.05,19.38,-2.35,-2.69
+Defense,KTOS,"Kratos Defense & Security Solutions, Inc.",32.31,0.51,-6.4,5.97,-24.92,-41.67,-57.79
+Defense,AVAV,"AeroVironment, Inc.",128.67,0.34,-7.83,35.19,-9.88,-28.62,-48.21
+Space,RKLB,Rocket Lab Corporation,53.46,-0.39,-4.57,3.69,-26.07,-47.06,-24.31
+Space,LUNR,"Intuitive Machines, Inc.",9.17,-1.61,-9.48,-8.21,-35.9,-54.64,-45.32
+Space,ASTS,"AST SpaceMobile, Inc.",25.19,-4.84,-15.7,-6.67,-57.53,-71.19,-66.12
+Space,RDW,Redwire Corporation,6.07,-1.14,-4.11,-5.45,-43.11,-49.08,-23.36
+Space,PL,Planet Labs PBC,11.64,-2.18,-10.46,3.37,-29.41,-63.15,-41.37
+Space,SPCX,Space Exploration Technologies Corp,151.0,-2.27,-1.91,14.89,0.29,-5.46,0.67
+Space,FLY,Firefly Aerospace Inc.,18.58,-2.08,-8.47,-4.37,-20.43,-33.71,-19.6
+Space,VSAT,"ViaSat, Inc.",59.83,-1.11,-6.49,-12.23,-14.37,-27.95,70.55
+Space,GSAT,"Globalstar, Inc.",87.48,-0.24,-0.21,1.14,5.4,7.84,41.1
+Crypto Miners,MARA,"MARA Holdings, Inc.",4.47,-5.7,-0.89,-20.32,-60.37,-67.2,-51.36
+Crypto Miners,RIOT,"Riot Platforms, Inc.",17.0,-4.55,-0.41,-3.68,-15.63,-28.89,30.67
+Crypto Miners,CLSK,"CleanSpark, Inc.",4.74,-7.06,0.64,-7.42,-63.08,-65.27,-54.4
+Crypto Miners,CIFR,Cipher Digital Inc.,6.41,-6.42,-2.06,12.06,-59.25,-71.92,-57.18
+Crypto Miners,WULF,TeraWulf Inc.,9.79,-7.73,-0.1,-9.94,-34.38,-58.32,-16.36
+Crypto Miners,IREN,IREN Limited,13.04,-7.65,6.8,-4.36,-68.01,-69.34,-66.57
+Crypto Miners,HUT,Hut 8 Corp.,53.35,-7.19,-4.44,1.46,-37.94,-50.07,11.49
+Crypto Miners,BTDR,Bitdeer Technologies Group,3.17,-7.85,9.31,1.93,-69.67,-79.56,-72.24
+Crypto Miners,CORZ,"Core Scientific, Inc.",10.84,-4.79,-0.05,-5.12,-32.28,-54.76,-26.69
+Crypto Equities,MSTR,Strategy Inc,62.42,-0.3,2.5,-19.85,-59.42,-37.49,-59.62
+Crypto Equities,COIN,"Coinbase Global, Inc.",93.3,-3.22,-3.81,-11.98,-49.84,-43.52,-59.54
+Crypto Equities,HOOD,"Robinhood Markets, Inc.",70.28,-2.48,-7.33,3.68,-37.29,-37.67,-39.14
+Crypto Equities,CRCL,"Circle Internet Group, Inc.",43.38,-3.66,-6.1,-10.26,-46.98,-32.02,-46.34
+Crypto Equities,GLXY,Galaxy Digital Inc.,9.4,-5.81,-0.53,-19.38,-58.99,-64.35,-58.93
+Crypto Equities,MARA,"MARA Holdings, Inc.",4.47,-5.7,-0.89,-20.32,-60.37,-67.2,-51.36
+Crypto,MSTR,Strategy Inc,62.42,-0.3,2.5,-19.85,-59.42,-37.49,-59.62
+Crypto,COIN,"Coinbase Global, Inc.",93.3,-3.22,-3.81,-11.98,-49.84,-43.52,-59.54
+Crypto,HOOD,"Robinhood Markets, Inc.",70.28,-2.48,-7.33,3.68,-37.29,-37.67,-39.14
+Crypto,CRCL,"Circle Internet Group, Inc.",43.38,-3.66,-6.1,-10.26,-46.98,-32.02,-46.34
+Crypto,GLXY,Galaxy Digital Inc.,9.4,-5.81,-0.53,-19.38,-58.99,-64.35,-58.93
+Crypto,MARA,"MARA Holdings, Inc.",4.47,-5.7,-0.89,-20.32,-60.37,-67.2,-51.36
+Crypto,RIOT,"Riot Platforms, Inc.",17.0,-4.55,-0.41,-3.68,-15.63,-28.89,30.67
+Crypto,IREN,IREN Limited,13.04,-7.65,6.8,-4.36,-68.01,-69.34,-66.57
+Fintech,PYPL,"PayPal Holdings, Inc.",55.84,-1.15,0.74,-4.81,5.22,25.75,-4.82
+Fintech,HOOD,"Robinhood Markets, Inc.",70.28,-2.48,-7.33,3.68,-37.29,-37.67,-39.14
+Fintech,COIN,"Coinbase Global, Inc.",93.3,-3.22,-3.81,-11.98,-49.84,-43.52,-59.54
+Fintech,AFRM,"Affirm Holdings, Inc.",66.08,-1.17,-0.84,4.77,-4.76,-21.85,-11.89
+Fintech,SOFI,"SoFi Technologies, Inc.",12.7,-0.63,-2.16,-4.8,-19.57,-32.09,-52.36
+Fintech,UPST,"Upstart Holdings, Inc.",17.06,-0.03,-6.72,-2.99,-25.79,-52.66,-61.25
+Fintech,NU,Nu Holdings Ltd.,12.81,-1.61,-2.21,-0.85,-3.25,-4.69,-24.91
+Fintech,TOST,"Toast, Inc.",33.72,0.12,1.41,-2.43,16.08,17.33,-5.73
+Fintech,BILL,"BILL Holdings, Inc.",61.73,0.06,-0.03,0.03,41.71,58.89,12.24
+Fintech,XYZ,"Block, Inc.",72.49,-0.21,-2.58,-5.41,-1.6,-7.6,10.3
+Banks,JPM,JP Morgan Chase & Co.,308.22,-0.95,-0.09,-5.42,-6.24,-8.82,-4.43
+Banks,BAC,Bank of America Corporation,46.7,-1.04,-0.29,-4.66,-13.37,-20.76,-15.14
+Banks,WFC,Wells Fargo & Company,78.48,-1.07,-0.18,-4.23,-1.1,-9.39,-15.88
+Banks,C,"Citigroup, Inc.",110.65,-0.92,0.31,-4.93,-13.52,-22.01,-5.6
+Banks,GS,"Goldman Sachs Group, Inc. (The)",803.22,-1.28,-1.48,-2.93,-10.36,-22.69,-9.14
+Banks,MS,Morgan Stanley,164.37,-1.45,-2.07,-4.81,-11.66,-23.45,-7.92
+Banks,USB,U.S. Bancorp,52.61,-1.33,-0.72,-11.68,-8.2,-15.42,-1.35
+Banks,PNC,"PNC Financial Services Group, Inc. (The)",200.42,-1.42,-0.51,-10.29,-8.92,-20.92,-3.98
+Banks,TFC,Truist Financial Corporation,42.04,-1.75,-0.66,-13.27,-8.49,-18.21,-14.65
+Banks,COF,Capital One Financial Corporation,166.79,-1.65,-2.18,-9.83,-13.12,-19.62,-31.74
+Regional Banks,RF,Regions Financial Corporation,24.14,-1.47,-0.45,-14.34,-9.93,-22.05,-10.89
+Regional Banks,KEY,KeyCorp,17.87,-1.38,-0.45,-13.04,-10.16,-23.96,-13.38
+Regional Banks,FITB,Fifth Third Bancorp,46.4,-1.4,-0.79,-11.28,-7.77,-19.63,-0.96
+Regional Banks,CFG,"Citizens Financial Group, Inc.",55.0,-1.35,0.07,-12.43,-13.08,-24.1,-5.92
+Regional Banks,HBAN,Huntington Bancshares Incorporated,13.26,-1.34,-0.23,-12.13,-12.76,-27.38,-23.71
+Regional Banks,ZION,Zions Bancorporation N.A.,55.36,-1.53,-0.84,-12.32,-10.9,-22.03,-5.56
+Regional Banks,WAL,Western Alliance Bancorporation,61.64,-2.07,-1.39,-13.89,-17.26,-26.99,-26.77
+Regional Banks,MTB,M&T Bank Corporation,189.06,-1.22,-0.43,-13.14,-12.27,-22.38,-5.92
+Regional Banks,EWBC,"East West Bancorp, Inc.",113.09,-1.35,-0.88,-10.17,-8.12,-13.88,0.6
+Regional Banks,SSB,SouthState Bank Corporation,86.34,-1.46,-1.25,-16.22,-12.66,-15.43,-8.16
+Insurance Brokers,MRSH,Marsh,213.24,-1.06,1.22,-1.96,25.46,23.32,15.63
+Insurance Brokers,AON,Aon plc,325.9,-1.56,0.02,-6.69,17.45,-5.92,-7.18
+Insurance Brokers,AJG,Arthur J. Gallagher & Co.,284.88,-1.21,0.48,-2.09,24.17,18.23,10.8
+Insurance Brokers,WTW,Willis Towers Watson Public Limited Company,354.15,-0.98,0.64,-1.17,21.81,27.97,8.15
+Insurance Brokers,BRO,"Brown & Brown, Inc.",73.23,-1.35,0.3,-6.03,19.05,7.12,-8.2
+Insurance Brokers,RYAN,"Ryan Specialty Holdings, Inc.",46.88,-1.2,1.41,-6.24,26.5,15.87,-8.54
+Insurance Brokers,ERIE,Erie Indemnity Company,252.87,-0.76,0.1,-9.7,14.32,1.29,-11.27
+Oil Producers,XOM,ExxonMobil Holdings Corporation,161.81,-0.63,2.53,-0.2,0.19,17.98,34.74
+Oil Producers,CVX,Chevron Corporation,213.12,-0.93,3.06,-0.61,4.82,26.65,40.06
+Oil Producers,COP,ConocoPhillips,138.39,-0.84,3.11,0.12,11.29,32.91,47.84
+Oil Producers,EOG,"EOG Resources, Inc.",149.46,-0.65,3.17,-0.96,8.31,15.43,42.34
+Oil Producers,OXY,Occidental Petroleum Corporation,52.84,-0.94,2.21,-3.56,-5.13,9.08,28.13
+Oil Producers,FANG,"Diamondback Energy, Inc.",174.69,-1.11,1.81,-5.11,-4.65,1.69,15.62
+Oil Producers,DVN,Devon Energy Corporation,44.03,-0.2,4.14,1.5,-4.34,8.05,20.04
+Oil Producers,APA,APA Corporation,42.95,-0.37,4.76,-8.09,3.86,33.47,74.74
+Oil Producers,OVV,Ovintiv Inc. (DE),57.97,-1.33,1.83,-7.5,0.19,10.48,48.26
+Oil Producers,PR,Permian Resources Corporation,20.53,-1.35,1.43,-5.91,-1.96,13.8,46.43
+Oil & Gas Midstream,EPD,Enterprise Products Partners L.P.,38.2,-0.73,2.69,5.23,7.45,4.43,19.0
+Oil & Gas Midstream,ET,Energy Transfer LP,19.52,0.26,1.88,2.9,-0.91,2.79,18.66
+Oil & Gas Midstream,WMB,"Williams Companies, Inc. (The)",74.04,-0.58,0.95,9.32,9.12,0.65,23.17
+Oil & Gas Midstream,KMI,"Kinder Morgan, Inc.",34.04,-0.18,2.53,5.55,13.28,6.34,23.83
+Oil & Gas Midstream,OKE,"ONEOK, Inc.",94.9,-0.52,3.1,7.8,11.92,9.52,29.19
+Oil & Gas Midstream,TRGP,"Targa Resources, Inc.",318.68,-0.46,2.78,11.91,18.52,22.22,73.36
+Oil & Gas Midstream,MPLX,MPLX LP,59.08,-0.57,0.99,4.42,4.81,5.5,10.97
+Oil & Gas Midstream,ENB,Enbridge Inc,49.3,-0.68,1.75,4.54,6.59,-8.31,2.88
+Marine Shipping,ZIM,ZIM Integrated Shipping Services Ltd.,33.69,-0.53,0.63,15.53,15.77,31.45,55.47
+Marine Shipping,DAC,Danaos Corporation,154.6,-0.14,3.9,9.21,-0.58,24.31,64.12
+Marine Shipping,GSL,Global Ship Lease Inc New,42.97,-0.72,3.92,6.02,-2.1,12.08,22.18
+Marine Shipping,SBLK,Star Bulk Carriers Corp.,29.48,-1.04,4.17,5.17,-0.44,16.2,52.27
+Marine Shipping,STNG,Scorpio Tankers Inc.,83.85,-1.11,5.63,4.42,0.82,16.62,65.91
+Marine Shipping,INSW,"International Seaways, Inc.",116.59,-1.31,10.47,12.43,6.47,44.94,141.89
+Marine Shipping,FRO,Frontline Plc,54.03,-0.37,9.46,13.44,9.37,50.33,154.74
+Marine Shipping,DHT,"DHT Holdings, Inc.",25.37,-0.2,10.02,15.79,13.26,48.54,109.32
+Marine Shipping,MATX,"Matson, Inc.",199.4,-0.35,2.13,5.78,-9.33,-2.48,60.68
+Marine Shipping,TRMD,TORM plc,40.28,-0.98,7.3,16.82,7.38,48.74,102.72
+Aerospace,BA,Boeing Company (The),160.59,-0.17,-0.81,-3.86,-13.66,-27.33,-26.39
+Aerospace,GE,GE Aerospace,351.43,-0.86,0.42,7.8,13.3,-7.47,13.46
+Aerospace,RTX,RTX Corporation,209.3,0.16,0.79,5.44,13.14,7.46,14.06
+Aerospace,TDG,Transdigm Group Inc.,1293.24,-0.67,0.51,10.05,19.38,-2.35,-2.69
+Aerospace,HWM,Howmet Aerospace Inc.,245.71,-0.99,0.21,12.31,8.89,-9.63,19.57
+Aerospace,HEI,Heico Corporation,347.15,0.44,-0.44,1.05,14.82,-3.97,7.4
+Aerospace,TXT,Textron Inc.,81.31,-0.1,-0.23,-0.87,6.99,-11.91,-7.08
+Aerospace,HXL,Hexcel Corporation,82.5,1.21,2.14,9.1,-2.37,-16.67,11.08
+Aerospace,CW,Curtiss-Wright Corporation,499.08,-1.3,-1.6,8.5,-7.9,-34.89,-10.01
+Aerospace,ATI,ATI Inc.,222.72,0.08,3.48,21.49,18.76,15.1,93.1
+Homebuilders,DHI,"D.R. Horton, Inc.",127.09,-2.6,-2.72,-18.81,-6.03,-19.04,-11.95
+Homebuilders,LEN,Lennar Corporation,60.63,-4.2,-3.87,-29.12,-24.85,-30.89,-41.14
+Homebuilders,PHM,"PulteGroup, Inc.",110.52,-2.57,-2.44,-17.94,-3.66,-16.84,-6.69
+Homebuilders,NVR,"NVR, Inc.",4703.87,-1.39,-2.02,-21.51,-23.26,-29.57,-35.45
+Homebuilders,TOL,"Toll Brothers, Inc.",127.82,-2.42,-2.43,-16.78,-5.42,-19.51,-5.47
+Homebuilders,KBH,KB Home,39.52,-1.03,1.31,-20.98,-13.47,-35.02,-30.07
+Homebuilders,MTH,Meritage Homes Corporation,54.9,-2.69,-2.99,-16.98,-11.92,-33.07,-16.39
+Homebuilders,SKY,"Champion Homes, Inc.",90.93,-2.09,-2.31,-7.71,7.46,7.28,7.61
+Travel,BKNG,Booking Holdings Inc. Common Stock,146.78,-1.62,-3.91,-1.82,-10.21,-20.38,-31.5
+Travel,ABNB,"Airbnb, Inc.",181.71,-0.23,-1.6,1.7,12.76,24.03,33.67
+Travel,EXPE,"Expedia Group, Inc.",229.95,-1.11,-3.84,-7.0,-13.11,-13.41,-18.75
+Travel,MAR,Marriott International,408.38,-0.07,2.09,-3.0,14.14,10.41,31.5
+Travel,HLT,Hilton Worldwide Holdings Inc.,357.42,-0.22,1.97,-3.38,12.41,7.06,24.59
+Travel,CCL,Carnival Corporation Ltd.,30.23,1.27,-1.79,7.27,22.59,4.57,-1.5
+Travel,RCL,Royal Caribbean Cruises Ltd.,306.89,1.16,-1.51,-3.58,15.32,-0.04,10.19
+Travel,NCLH,Norwegian Cruise Line Holdings Ltd.,17.97,2.04,-3.39,6.27,23.08,-13.9,-20.2
+Travel,DAL,"Delta Air Lines, Inc.",84.47,1.6,1.22,-0.04,0.84,-11.01,20.93
+Travel,UAL,"United Airlines Holdings, Inc.",109.94,1.91,2.76,2.91,-0.91,-20.32,-2.36
+Casinos,LVS,Las Vegas Sands Corp.,35.85,-2.37,1.96,-10.2,-5.26,-22.57,-45.02
+Casinos,WYNN,"Wynn Resorts, Limited",79.77,-2.16,-0.11,-9.71,0.86,-17.24,-33.57
+Casinos,MGM,MGM Resorts International,32.15,-2.84,-1.08,-8.27,3.31,-32.46,-12.23
+Casinos,CZR,"Caesars Entertainment, Inc.",29.73,-0.47,0.95,1.33,0.32,-2.49,26.03
+Casinos,MLCO,Melco Resorts & Entertainment Limited,3.54,-3.8,-3.01,-20.27,-20.27,-32.44,-53.73
+Casinos,BYD,Boyd Gaming Corporation,76.55,-2.08,0.46,-2.76,14.87,-13.31,-10.3
+Casinos,PENN,"PENN Entertainment, Inc.",17.13,-3.82,-2.11,-11.01,16.69,-20.29,15.43
+Casinos,DKNG,DraftKings Inc.,17.35,-3.07,1.11,-1.53,-9.54,-32.39,-49.84
+Casinos,CHDN,"Churchill Downs, Incorporated",93.8,-2.18,-0.28,-3.55,23.78,5.05,-17.22
+Payments,V,Visa Inc.,443.11,-0.85,0.56,2.81,23.65,25.7,26.65
+Payments,MA,Mastercard Incorporated,676.52,-0.97,0.52,1.36,22.78,27.71,18.54
+Payments,AXP,American Express Company,301.47,-1.44,-0.38,-4.9,-0.5,-13.74,-18.41
+Payments,PYPL,"PayPal Holdings, Inc.",55.84,-1.15,0.74,-4.81,5.22,25.75,-4.82
+Payments,FIS,"Fidelity National Information Services, Inc.",23.96,-3.97,-3.0,-13.91,-27.92,-41.73,-63.97
+Payments,FISV,"Fiserv, Inc.",48.39,-3.62,-1.85,-20.45,6.23,-5.52,-28.34
+Payments,GPN,Global Payments Inc.,87.23,-2.14,-2.54,-9.61,6.38,15.16,12.41
+Payments,TOST,"Toast, Inc.",33.72,0.12,1.41,-2.43,16.08,17.33,-5.73
+Payments,CPAY,"Corpay, Inc.",465.71,-0.69,-0.21,1.18,19.83,35.01,54.39
+Reshoring,CAT,"Caterpillar, Inc.",574.12,-1.69,0.37,0.57,-29.17,-42.66,-0.6
+Reshoring,DE,Deere & Company,627.68,-1.33,-0.6,-4.9,-5.53,-1.62,34.7
+Reshoring,EMR,Emerson Electric Company,162.81,-1.3,0.48,-0.76,6.17,15.81,22.2
+Reshoring,ETN,"Eaton Corporation, PLC",331.14,-0.61,0.35,-0.16,-22.92,-18.99,2.45
+Reshoring,PH,Parker-Hannifin Corporation,950.96,-0.84,0.4,3.25,-0.09,-2.62,7.87
+Reshoring,URI,"United Rentals, Inc.",1120.1,-1.03,1.48,5.17,11.58,-0.49,38.18
+Reshoring,CMI,Cummins Inc.,446.26,-1.62,0.71,2.71,-13.35,-34.66,-12.58
+Reshoring,PCAR,PACCAR Inc.,106.04,-1.73,1.14,-3.63,-3.31,-12.54,-3.42
+Reshoring,HON,Honeywell International Inc.,233.21,-1.26,1.45,1.06,10.56,4.92,13.69
+Reshoring,ROK,"Rockwell Automation, Inc.",398.02,-1.52,-0.06,-0.97,-8.42,-17.42,1.54
+Water,AWK,"American Water Works Company, Inc.",152.05,-1.25,-1.26,-0.94,17.81,14.3,16.75
+Water,WTRG,"Essential Utilities, Inc.",46.17,-1.22,-1.33,-0.5,18.69,20.11,20.74
+Water,XYL,Xylem Inc.,96.18,-2.05,-1.01,0.99,-5.02,-18.5,-29.43
+Water,ECL,Ecolab Inc.,304.19,-0.82,0.04,-2.54,11.55,9.05,16.46
+Water,PNR,Pentair plc.,64.9,-2.19,-1.77,-11.9,22.31,-15.88,-37.73
+Water,VLTO,Veralto Corp,117.25,-0.57,0.64,-1.99,23.89,29.14,18.17
+Water,FELE,"Franklin Electric Co., Inc.",99.08,-1.89,-0.54,-0.67,3.59,-6.11,3.72
+Water,AWR,American States Water Company,86.44,-1.34,-2.72,-3.25,5.45,3.62,19.44
+Water,WMS,"Advanced Drainage Systems, Inc.",111.15,-1.54,-2.72,-8.16,-12.09,-26.95,-23.37
+Waste,WM,"Waste Management, Inc.",240.8,-1.08,0.68,-1.81,17.9,6.76,9.78
+Waste,RSG,"Republic Services, Inc.",251.16,-0.27,1.73,-0.61,19.34,16.65,19.29
+Waste,WCN,"Waste Connections, Inc.",173.88,-1.11,0.75,-6.93,13.05,4.86,-0.57
+Waste,CLH,"Clean Harbors, Inc.",288.68,-0.63,0.42,-2.65,-6.88,-1.21,23.27
+Waste,CWST,"Casella Waste Systems, Inc.",96.88,-1.33,0.02,-3.28,20.89,1.14,-1.08
+Waste,GFL,"GFL Environmental Inc. Subordinate voting shares, no par value",38.92,-1.79,0.36,-9.59,-6.78,3.4,-9.66
+Railroads,UNP,Union Pacific Corporation,291.18,-0.78,1.61,-2.5,7.48,4.37,25.86
+Railroads,CSX,CSX Corporation,49.62,-1.02,2.39,-3.41,7.33,2.12,36.34
+Railroads,NSC,Norfolk Southern Corporation,331.41,-1.01,1.97,1.36,7.74,3.05,14.72
+Railroads,CP,Canadian Pacific Kansas City Limited,92.63,-0.75,1.79,-0.98,8.98,8.01,25.46
+Railroads,CNI,Canadian National Railway Company,123.85,-0.29,2.38,-1.56,4.7,2.61,25.2
+Railroads,WAB,Westinghouse Air Brake Technologies Corporation,287.57,-0.81,0.61,-3.82,0.9,8.29,34.62
+Railroads,GBX,"Greenbrier Companies, Inc. (The)",32.44,-1.64,-0.18,-14.36,-18.9,-31.66,-30.43
+Railroads,TRN,"Trinity Industries, Inc.",27.86,-1.07,0.94,-9.16,9.56,-17.7,5.29
+Trucking,ODFL,"Old Dominion Freight Line, Inc.",170.94,-0.95,0.77,-2.88,-1.18,-21.94,8.36
+Trucking,SAIA,"Saia, Inc.",318.28,-1.08,1.26,-4.15,-3.76,-24.55,-2.67
+Trucking,XPO,"XPO, Inc.",190.19,-1.55,1.12,5.03,9.44,-8.59,40.33
+Trucking,JBHT,"J.B. Hunt Transport Services, Inc.",224.18,-1.2,1.21,-3.19,0.08,-23.24,15.3
+Trucking,KNX,Knight-Swift Transportation Holdings Inc.,58.74,-1.09,1.12,-6.48,-7.5,-24.74,12.12
+Trucking,ARCB,ArcBest Corporation,125.79,-1.84,1.62,-3.53,-0.61,-9.8,69.41
+Trucking,TFII,TFI International Inc.,92.82,-2.06,0.36,-0.16,-22.55,-34.84,-10.93
+Trucking,WERN,"Werner Enterprises, Inc.",25.75,-1.9,-0.08,-3.56,-24.22,-41.24,-14.2
+Steel,NUE,Nucor Corporation,278.15,-2.01,3.21,8.14,20.23,26.49,68.39
+Steel,STLD,"Steel Dynamics, Inc.",223.48,-2.74,2.17,0.63,0.67,1.31,30.21
+Steel,CLF,Cleveland-Cliffs Inc.,13.66,-1.09,5.08,15.27,25.9,41.55,1.11
+Steel,RS,"Reliance, Inc.",410.62,-1.21,0.65,-3.42,7.16,9.04,41.19
+Steel,CMC,Commercial Metals Company,58.68,-3.42,-1.06,-1.48,-4.04,-5.09,-16.29
+Steel,MT,Arcelor Mittal NY Registry Shares NEW,60.7,-0.93,-0.65,1.23,-5.72,-2.36,30.31
+Steel,GGB,Gerdau S.A.,4.4,-2.0,1.85,-6.98,-6.78,8.37,17.33
+Brazil,PBR,Petroleo Brasileiro S.A. Petrobras,16.49,-1.08,2.55,-2.48,-20.85,1.98,38.8
+Brazil,VALE,VALE S.A.,9.47,-1.76,-2.27,-8.33,-28.37,-37.12,-28.53
+Brazil,ITUB,Itau Unibanco Banco Holding SA,6.86,-1.01,0.44,-11.31,-19.39,-17.05,-5.77
+Brazil,BBD,Banco Bradesco Sa,2.43,-2.8,-1.62,-15.33,-30.97,-30.57,-28.11
+Brazil,ABEV,Ambev S.A.,2.58,-0.39,-0.39,-10.73,-11.64,-17.83,3.61
+Brazil,EMBJ,Embraer S.A.,19.97,-0.5,0.76,4.66,6.66,25.78,22.87
+Brazil,NU,Nu Holdings Ltd.,12.81,-1.61,-2.21,-0.85,-3.25,-4.69,-24.91
+Brazil,GGB,Gerdau S.A.,4.4,-2.0,1.85,-6.98,-6.78,8.37,17.33
+Brazil,SBS,Companhia de saneamento Basico Do Estado De Sao Paulo - Sabesp,4.78,-0.83,-0.62,-11.15,-9.47,-17.59,-1.61
+Brazil,STNE,StoneCo Ltd.,7.13,-1.38,-3.71,-11.54,-23.99,-36.05,-52.34
+Brazil,VIV,Telefonica Brasil S.A.,12.49,-0.95,-1.19,-2.57,9.56,-4.98,2.88
+Argentina,MELI,"MercadoLibre, Inc.",1465.02,-1.92,-2.58,-3.9,-15.28,-16.66,-27.74
+Argentina,YPF,YPF Sociedad Anonima,38.03,-0.13,0.69,15.14,-23.94,-15.38,3.99
+Argentina,GGAL,Grupo Financiero Galicia S.A.,31.48,-0.35,-2.69,10.17,-14.92,-36.94,-41.64
+Argentina,BMA,Banco Macro S.A.,58.41,-0.58,-3.61,11.77,-11.77,-35.71,-35.64
+Argentina,PAM,Pampa Energia S.A.,71.28,-0.71,-2.16,11.72,-7.56,-10.77,-19.4
+Argentina,VIST,Vista Energy S.A.B. de C.V.,51.64,-1.71,1.02,-2.93,-20.8,-17.48,6.26
+Argentina,TEO,Telecom Argentina SA,11.17,0.27,-6.29,6.28,-9.55,-12.94,-4.12
+Argentina,CEPU,Central Puerto S.A.,12.29,-0.89,-0.73,13.69,1.49,-16.51,-29.97
+Argentina,BBAR,Banco BBVA Argentina S.A.,9.88,0.0,-5.54,7.04,-22.14,-49.82,-45.77
+Argentina,ARCO,Arcos Dorados Holdings Inc.,6.56,0.92,0.77,-7.48,-7.61,-19.9,-10.75

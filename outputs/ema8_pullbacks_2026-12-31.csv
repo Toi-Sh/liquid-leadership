@@ -1,0 +1,8 @@
+name,close,ema8w,dist_to_ema8w_pct,ema8w_slope_pct,off_8w_high_pct,tagged_ema8w,ema8w_rising,signal,tradingview_url,description,exchange,industry,Perf.1M,Perf.3M,Perf.6M
+AMLX,31.55,31.3533,0.63,0.18,10.02,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:AMLX&interval=D,"Amylyx Pharmaceuticals, Inc.",NASDAQ,Pharmaceuticals: Major,-1.251956181533642,10.23759608665269,74.11699779249447
+CDNA,81.195,80.0114,1.48,0.424,13.18,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:CDNA&interval=D,"CareDx, Inc.",NASDAQ,Medical Specialties,2.4865888292836846,25.001924409206367,172.28370221327964
+SHAZ,28.39,27.8178,2.06,0.591,17.18,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:SHAZ&interval=D,"SharonAI Holdings, Inc.",NASDAQ,Data Processing Services,48.48326359832636,-48.193430656934304,-64.11099171986599
+VIA,42.79,41.7379,2.52,0.725,11.54,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:VIA&interval=D,"Via Transportation, Inc.",NYSE,Packaged Software,-10.761209593326388,38.658457550226835,128.091684434968
+AVAV,128.67,125.458,2.56,0.737,12.83,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:AVAV&interval=D,"AeroVironment, Inc.",NASDAQ,Aerospace & Defense,35.18596343769698,-9.879180528804074,-28.61581137309293
+LQDA,61.27,59.6573,2.7,0.778,11.71,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:LQDA&interval=D,Liquidia Corporation,NASDAQ,Pharmaceuticals: Major,4.8964218455744,155.7178631051753,-23.374187093546762
+ZETA,36.41,35.382,2.91,0.837,7.45,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:ZETA&interval=D,Zeta Global Holdings Corp.,NYSE,Packaged Software,8.395355760643028,13.674679987511693,75.09016590526566
