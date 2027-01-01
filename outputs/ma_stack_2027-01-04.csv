@@ -1,0 +1,2 @@
+name,close,SMA5,SMA10,SMA20,SMA30,sma5_gt_sma10,sma20_gt_sma30,sma20_30_gap_pct,cross_days_ago,signal,tradingview_url,description,exchange,industry,Perf.1M,Perf.3M,Perf.6M
+WING,161.5,162.444,157.504,157.195,156.1075,True,True,0.697,,20x30_NEAR,https://www.tradingview.com/chart/?symbol=NASDAQ:WING&interval=D,Wingstop Inc.,NASDAQ,Restaurants,-0.9452492020623571,55.03146164561218,-8.830009603977174

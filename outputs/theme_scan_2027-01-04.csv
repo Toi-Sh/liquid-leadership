@@ -1,0 +1,3 @@
+name,description,exchange,industry,close,change,volume,earn_yoy,sales_yoy,Perf.1M,sma10_rising,sma20_rising,tradingview_url
+PLTR,Palantir Technologies Inc.,NASDAQ,Packaged Software,210.54,-1.1177907195190662,15134794,136.86486486486487,95.87051643733088,23.310296357034076,True,True,https://www.tradingview.com/chart/?symbol=NASDAQ:PLTR&interval=D
+DELL,Dell Technologies Inc.,NYSE,Computer Processing Hardware,357.6,-0.4897595725734614,3961394,287.55545793981986,103.20946570530597,7.1364371741866055,True,True,https://www.tradingview.com/chart/?symbol=NYSE:DELL&interval=D

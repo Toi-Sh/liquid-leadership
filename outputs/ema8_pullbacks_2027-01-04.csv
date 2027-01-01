@@ -1,0 +1,5 @@
+name,close,ema8w,dist_to_ema8w_pct,ema8w_slope_pct,off_8w_high_pct,tagged_ema8w,ema8w_rising,signal,tradingview_url,description,exchange,industry,Perf.1M,Perf.3M,Perf.6M
+CDNA,81.195,80.0114,1.48,0.424,13.18,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:CDNA&interval=D,"CareDx, Inc.",NASDAQ,Medical Specialties,1.926977687626788,21.21212121212122,169.61770623742458
+VIA,42.79,41.7379,2.52,0.725,11.54,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:VIA&interval=D,"Via Transportation, Inc.",NYSE,Packaged Software,-8.960650128314795,38.845401174168295,126.91897654584221
+LQDA,61.27,59.6573,2.7,0.778,11.71,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NASDAQ:LQDA&interval=D,Liquidia Corporation,NASDAQ,Pharmaceuticals: Major,7.798325191905092,131.50992881228922,-22.72386193096548
+ZETA,36.41,35.382,2.91,0.837,7.45,True,True,EMA8W_PB,https://www.tradingview.com/chart/?symbol=NYSE:ZETA&interval=D,Zeta Global Holdings Corp.,NYSE,Packaged Software,6.015693112467307,11.764705882352931,75.42678528492424
